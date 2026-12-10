@@ -9,3 +9,4 @@ These rules are repeated in short form inside each recipe, so a recipe still wor
 5. **Thin evidence gets a short answer.** With fewer than 10 matching posts, say so, report what is there in a few lines and stop. Do not stretch three posts into a trend.
 6. **Research, not outreach.** These recipes produce insight. They do not draft replies or messages. If the reader wants to contact someone, point them to `getwarmleads://playbook` and respect each lead's `reply_channel` (`do_not_reply` means no reply).
 7. **Finish honestly.** End with the section "What a fuller read would add": how many of the posts you used were locked, and which questions in the report could not be answered from the curator's lines alone.
+8. **Leave out where posts were made.** No site totals and no community names in a report. A third party named in a curator's line stays unnamed.

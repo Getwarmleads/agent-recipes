@@ -36,3 +36,5 @@ Open the recipe file and follow its steps and report format exactly. If the requ
 - Fewer than 10 matching posts: say so, give a short note and stop.
 - This is research. Do not draft replies or messages. For outreach, point the user to `getwarmleads://playbook` and respect each lead's `reply_channel`.
 - End with "What a fuller read would add": how many posts were locked and which questions the curator's lines could not answer.
+- Leave out where posts were made: no site totals, no community names. A third party named in a curator's line stays unnamed.
+- `find_leads` pages with `cursor` (pass the previous answer's `next_cursor`); the leads are in `data`.

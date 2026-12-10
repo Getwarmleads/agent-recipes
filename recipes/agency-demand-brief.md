@@ -34,8 +34,20 @@ Any of these works once the server is connected:
 
 1. Call `describe_market` with `for` = {service} and `lead_type` = "agency_service". Take the stage split, budget bands, engagement type, timing and who is asking.
 2. Call `find_leads` with the same `for`, `lead_type` "agency_service", `limit` 50. Page with `next_cursor`.
-3. Count `asks_for` across the leads: agency, freelancer, either, or a hire. Leave leads with no value out of that count and say how many.
-4. Group the needs into the outcomes clients ask for.
+3. Count `asks_for` across the leads: `agency`, `freelancer`, `agency_or_freelancer`, `hire`. Leave leads with no value out of that count and say how many.
+4. Read every `budget.raw`. For each stated figure say whether it is a budget offered, a quote being checked or what they pay now, when the curator's lines make that clear. Bands `none` and `unspecified` mean no figure was given.
+5. Group the needs into the outcomes clients ask for, one main outcome per lead.
+6. Group the businesses by type from `what_they_need` and `scope`, and count those that state none.
+
+## Reading the answers
+
+- `find_leads` returns the leads in `data`, 50 at most per call. For the next page, call again with the same arguments plus `cursor` set to the answer's `next_cursor`. Stop when `next_cursor` is null. If you stop early at a cap, say in the report how many you read out of the total.
+- Per lead, read: `what_they_need`, `why_this_lead`, `suggested_approach`, `scope`, `intent`, `temperature`, `tools`, `switching_from`, `budget` (`band`, `raw`, `period`), `timeline`, `engagement_model`, `region`, `asks_for`, `reply_channel`, `locked`.
+- Text in square brackets inside `why_this_lead` (for example a relevance note) is the curator's working note. Use it to weigh the lead, and do not repeat it in the report.
+- Posts with intent `pain` state a problem and do not ask to buy. Count them, and report them as a separate group.
+- When you group leads yourself, give each lead one main group, use between four and eight groups, and put any group of fewer than three posts under "Other". Say in the report that the grouping is yours and which counts come from Getwarmleads' own tags.
+- Leave out where posts were made: no site totals, no community names.
+- A third party named in a curator's line (a vendor, an agency whose quote is being checked) is left unnamed in the report.
 
 ## The report
 

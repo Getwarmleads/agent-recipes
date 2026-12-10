@@ -32,16 +32,30 @@ Any of these works once the server is connected:
 
 ## Steps
 
-1. Call `competitor_displacement` with `tool` = {product}. Take `leaving`, the hot / warm / cold split, `comparing`, `top_destinations`, `top_triggers`, `trend_7d` and `lead_ids`.
+1. Call `competitor_displacement` with `tool` = {product}. Take `leaving`, the hot / warm / cold split, `comparing`, `top_destinations`, `top_triggers` and `trend_7d`.
 2. Call `find_leads` with `filters.switching_from` = [{product}] and `limit` 50. Follow `next_cursor` until you have every lead or 150 of them.
-3. Group the leads by the reason for leaving. Use `top_triggers` first; for leads with no trigger, read the curator's need and reason and assign the closest group or "not stated".
-4. Note what each group asks for in the replacement.
+3. Group the leads by the reason for leaving, from `what_they_need`, `why_this_lead` and `suggested_approach`. A lead carries no trigger field: use `top_triggers` only as a cross-check, and say when your count differs from it.
+4. Count the products people are weighing from each lead's `tools`, leaving out {product} and its own add-ons and any tool named only as something they already use. Call them candidates. Only `top_destinations` counts as a destination.
+5. Call `find_leads` with `filters.tool` = [{product}] and `filters.intent` = ["comparing"] to read the people still comparing it, and report them as their own short section.
+6. Set aside leads that want to keep {product} and add to it. Report them as "staying and adding", not as leaving.
+7. Note what each group asks for in the replacement.
+
+## Reading the answers
+
+- `find_leads` returns the leads in `data`, 50 at most per call. For the next page, call again with the same arguments plus `cursor` set to the answer's `next_cursor`. Stop when `next_cursor` is null. If you stop early at a cap, say in the report how many you read out of the total.
+- Per lead, read: `what_they_need`, `why_this_lead`, `suggested_approach`, `scope`, `intent`, `temperature`, `tools`, `switching_from`, `budget` (`band`, `raw`, `period`), `timeline`, `engagement_model`, `region`, `asks_for`, `reply_channel`, `locked`.
+- Text in square brackets inside `why_this_lead` (for example a relevance note) is the curator's working note. Use it to weigh the lead, and do not repeat it in the report.
+- Posts with intent `pain` state a problem and do not ask to buy. Count them, and report them as a separate group.
+- When you group leads yourself, give each lead one main group, use between four and eight groups, and put any group of fewer than three posts under "Other". Say in the report that the grouping is yours and which counts come from Getwarmleads' own tags.
+- Leave out where posts were made: no site totals, no community names.
+- A third party named in a curator's line (a vendor, an agency whose quote is being checked) is left unnamed in the report.
 
 ## The report
 
 - **In one paragraph:** how many are leaving, how many more are comparing, and the main reason.
 - **Reasons for leaving, ranked:** each with its count and a one-line paraphrase of what those people need.
-- **Where they go:** destinations named, with counts, and how many name none.
+- **Where they go:** destinations, then candidates being weighed, with counts, and how many name none.
+- **Still comparing:** how many, and what they are weighing it against.
 - **What they want next:** the requirements that recur.
 - **If you compete with {product}:** what to lead with. **If you sell {product}:** what to fix or say first.
 

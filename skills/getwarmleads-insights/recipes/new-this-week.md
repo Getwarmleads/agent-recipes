@@ -38,6 +38,16 @@ Any of these works once the server is connected:
 3. Compare this run's stage split and products being left with the totals from `describe_market`.
 4. Keep the `as_of` from the answer and give it to the reader as the `since` for next time.
 
+## Reading the answers
+
+- `find_leads` returns the leads in `data`, 50 at most per call. For the next page, call again with the same arguments plus `cursor` set to the answer's `next_cursor`. Stop when `next_cursor` is null. If you stop early at a cap, say in the report how many you read out of the total.
+- Per lead, read: `what_they_need`, `why_this_lead`, `suggested_approach`, `scope`, `intent`, `temperature`, `tools`, `switching_from`, `budget` (`band`, `raw`, `period`), `timeline`, `engagement_model`, `region`, `asks_for`, `reply_channel`, `locked`.
+- Text in square brackets inside `why_this_lead` (for example a relevance note) is the curator's working note. Use it to weigh the lead, and do not repeat it in the report.
+- Posts with intent `pain` state a problem and do not ask to buy. Count them, and report them as a separate group.
+- When you group leads yourself, give each lead one main group, use between four and eight groups, and put any group of fewer than three posts under "Other". Say in the report that the grouping is yours and which counts come from Getwarmleads' own tags.
+- Leave out where posts were made: no site totals, no community names.
+- A third party named in a curator's line (a vendor, an agency whose quote is being checked) is left unnamed in the report.
+
 ## The report
 
 - **This week in one line.**
