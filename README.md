@@ -4,6 +4,27 @@ Ready-made research tasks for your AI agent. Each recipe tells an agent how to r
 
 Getwarmleads holds public posts of people asking to buy, compare or switch business software, or to hire an agency or freelancer. People read and pick every post by hand. The recipes turn that into insight for one category, one product or one agency service.
 
+## See what a deep report looks like
+
+An agent read all 154 posts about accounting software and came back with seven findings, eight named buyer segments, a switching map, an objection library, the words buyers use, and five plays.
+
+**[Open the full report](https://getwarmleads.github.io/agent-recipes/examples/market-intelligence-accounting/)** · [section by section](examples/market-intelligence-accounting/README.md)
+
+[![Market intelligence on accounting software: overview and brief](examples/market-intelligence-accounting/01-overview.png)](https://getwarmleads.github.io/agent-recipes/examples/market-intelligence-accounting/)
+
+A few of the findings:
+
+- People leaving QuickBooks have no agreed place to go: 16 of 31 name no alternative, and no rival is named more than twice.
+- The sharpest money pain is paying per company, not the price of the software.
+- A group of buyers is moving away from the cloud: 9 posts want desktop software back.
+- 41 posts ask for "cheap", and none names a price they would pay. They object to how pricing is structured.
+
+| | |
+| --- | --- |
+| [![Buyer segments](examples/market-intelligence-accounting/03-segments.png)](examples/market-intelligence-accounting/README.md) | [![Switching map](examples/market-intelligence-accounting/04-switching-map.png)](examples/market-intelligence-accounting/README.md) |
+
+Deep reports read the posts themselves, so they need full access. The quick recipes below work on public data with no sign-in.
+
 ## What you can ask
 
 | Recipe | What you get |
@@ -17,9 +38,9 @@ Getwarmleads holds public posts of people asking to buy, compare or switch busin
 | [What businesses asking for {service} want](recipes/agency-demand-brief.md) | For agencies and freelancers: who is hiring, what they ask for, budgets, timing, and agency, freelancer or hire. |
 | [What changed in {market} this week](recipes/new-this-week.md) | New and updated demand since your last run, and the posts worth reading first. |
 
-## Three real examples
+## Three quick examples
 
-Run on public data on 10 December 2026:
+Run on public data, with no sign-in, on 10 December 2026:
 
 - [How accounting software buyers buy](examples/market-snapshot-accounting.md): 154 posts. 60 looking, 45 switching, 33 comparing. Price comes up in 26.
 - [Why people leave QuickBooks](examples/why-buyers-leave-quickbooks.md): 26 leaving, 12 more comparing. 25 have not said where they are going.
