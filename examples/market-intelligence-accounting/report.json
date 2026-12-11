@@ -1,0 +1,1523 @@
+{
+ "title": "Accounting and bookkeeping software: who is asking, what pushed them, and where nobody is answering",
+ "as_of": "2026-12-10",
+ "posts_read": 154,
+ "method": "All 154 curated posts in the market (product type fin_accounting, last 90 days) were pulled with full access and each was read: the curator's fields plus the post excerpt and role. Each post was coded by hand on segment, role, trigger, current tool and what failed, alternatives named, decision criteria, fears, price figures and AI involvement (one row per lead in a scratch JSON file), then cross-tabulated. Baselines came from the market summaries for payroll (69 posts), payments (378) and CRM (118), and from the displacement tool for the QuickBooks products, Xero and spreadsheets.",
+ "limits": "This is a hand-picked sample of 154 public posts, not the market: counts show what the curator found, not how common something is. 127 of 154 come from one forum site, so forum-going owners and accountants are over-represented. Post excerpts are capped at 300 characters, so some detail (three price figures the market summary lists could not be located in the excerpts) is cut off. 25 of 154 posts are thin (title only, off-topic or likely seeded) and 2 are mis-tagged; they are counted but add little. Pain-point posts were only added to curation recently (14 of the 16 are from the last 30 days), which distorts any then-against-now comparison. Budget, timeline and region fields are empty on every lead. Replies to the posts are not in the data, so nothing here shows what answer actually won a buyer. No finding should be read as a market share.",
+ "headline_findings": [
+  {
+   "finding": "People leaving QuickBooks have no agreed place to go: most name no alternative at all, and no rival is named more than twice.",
+   "evidence": "31 of 154 posts are leaving a QuickBooks product (14 unspecified, 11 Desktop, 6 Online). 16 of those 31 name no alternative; 6 name only another product from the same vendor; 9 name an outside option. Across the 31, the most-named outside options get 2 posts each (Aplos, SlowBooks Pro). Xero is named as a destination in 0 of the 31, although 5 of 154 first-time choosers list it.",
+   "so_what": "The leaver is not comparing you with a rival, they are comparing you with staying. The open slot is to be the named default answer for one kind of leaver (by trade, by number of companies, by desktop habit), not a general 'alternative'."
+  },
+  {
+   "finding": "The sharpest money pain is not the price of the software, it is paying per company: owners with many small entities face a jump with nothing in between.",
+   "evidence": "10 of 154 posts need several companies in one system (9 form their own segment); 6 of those 9 state a figure or a count. Figures given: 140 USD a month for one entity against 400 USD a month quoted for the larger edition; about 2,000 USD a year for the larger desktop edition; entity counts of 2, 10+, about 20, 25, about 30 and 'thousands' of files. One post rejects the two big ERP names for five-month rollouts and very high quotes.",
+   "so_what": "Price by organisation, not by entity, and say so in the first line. A flat price for 'up to 30 companies' with one login and combined reports answers 10 posts directly; it is the clearest unserved pocket in the set."
+  },
+  {
+   "finding": "A group of buyers is moving away from the cloud, not towards it: they want software they own and that stays put.",
+   "evidence": "9 of 154 posts ask for a desktop or locally held product. Among them: 1 is going back from the online product to desktop, 2 are trying to buy old one-off licences and worry whether they are genuine, 4 were pushed by an expiring or no-longer-validated copy. 3 of the 9 say outright that the online version drops functions they use; 6 of the 11 Desktop leavers mention the vendor's online product and most reject it on function or per-file cost.",
+   "so_what": "A 'move to the cloud' message loses these people. What they are defending is function parity, a fixed cost and control of their files. Lead with 'everything you do today still works, here is the list' and a one-off or fixed-price option."
+  },
+  {
+   "finding": "The newest AI question is not 'which software' but 'can this replace my bookkeeper', and it all arrived in the last few days.",
+   "evidence": "24 of 154 posts involve AI. 4 posts ask about replacing a human bookkeeper or accountant, all from the last 2 days. With pain posts set aside, AI appears in 14 of 70 posts from the last 30 days against 7 of 68 from the 60 days before. 4 of the 24 state a fear of AI errors; 1 tried general AI assistants on bank statements and found missing entries; 1 turned down an AI-native ledger because it could not do past years.",
+   "so_what": "Owners are pricing you against a person's fee, not against other software. Sell the outcome (books done, checked, undoable) and show the control: review step, rollback, past-year catch-up. Finance staff (9 of the 25 posts from bookkeepers, firms and in-house finance) ask the same thing in a more careful voice."
+  },
+  {
+   "finding": "About one in seven posts does not want a new ledger at all: they want one gap beside it fixed.",
+   "evidence": "23 of 154 posts (13 from online sellers untangling payouts, 10 wanting an add-on) keep their ledger and ask for a connector or helper; only 1 of the 23 is weighing a ledger change. 8 of the 13 seller posts are set off by weekly or monthly manual matching, and 20 of the 27 posts triggered by manual work name no product at all.",
+   "so_what": "These buyers do not know the product category exists. Content that names the job ('one deposit, many orders, which made money') will reach them; a ledger-replacement pitch will not."
+  },
+  {
+   "finding": "'Cheap' usually means 'I barely use it', and nobody says what they would pay.",
+   "evidence": "41 of 154 posts ask for low price or free. 7 posts give a currency figure and every one is what they pay now or were quoted; 0 of 154 state a price they would accept. The complaints are about shape: a monthly fee for a few invoices a year, a fee per entity, a fee that keeps rising (6 posts triggered by a rise, all 6 switching).",
+   "so_what": "Do not answer with a discount. Answer with a pricing shape: pay per invoice sent, flat for many entities, a price lock. One buyer has searched for over a year without switching, so a lower price alone does not move them."
+  },
+  {
+   "finding": "Nobody in this market says they are ready to buy, and the asker is far more often one person than a team.",
+   "evidence": "0 of 154 posts are at ready-to-buy, against 4 of 69 in payroll, 4 of 118 in CRM and 4 of 378 in payments. Where size is stated, 14 are individuals, 8 teams and 3 larger organisations; payroll is 2, 18 and 11.",
+   "so_what": "Expect a long, advice-led sale to a single owner. Helpful public answers and guides will outperform demos and sales calls."
+  }
+ ],
+ "segments": [
+  {
+   "name": "QuickBooks walk-outs",
+   "size": "14 of 154 (9%)",
+   "who": "Small-business owners and founders on the main or online product; 9 of 14 are clearly owners, 5 give no role.",
+   "situation": "Angry rather than curious. Several posts are one line. 11 of the 14 are from the last 30 days.",
+   "trigger": "A price rise (4 of 14), bad support (2 of 14), general anger at the vendor (1), nothing stated (4).",
+   "what_they_want": "Something cheaper (4 of 14) that their accountant will accept (3 of 14), with real support (2 of 14).",
+   "what_they_reject": "The vendor, more than the product. 2 of 14 also drop its payment processing or say they will not start a new business on it.",
+   "price_sense": "One figure: paying 60 USD a month more than four years ago. No target price given.",
+   "urgency": "High in mood, low in plan: 11 of the 14 name no alternative.",
+   "how_to_win": "Give them a destination and a route: 'what moves over, what does not, how long, what your accountant needs to do'. Name your price for the next two years. Keep the tone calm; several are venting and should get help, not a pitch.",
+   "lead_ids": [
+    {
+     "lead_id": "C2-4906",
+     "reply_channel": "help_only"
+    },
+    {
+     "lead_id": "C2-1213",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "X-0054",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "X-0048",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-4842",
+     "reply_channel": "help_only"
+    },
+    {
+     "lead_id": "X-0005",
+     "reply_channel": "late_reply_answer_only"
+    }
+   ]
+  },
+  {
+   "name": "Desktop holdouts",
+   "size": "10 of 154 (6%)",
+   "who": "Long-time desktop users: trades, small manufacturers, a part-time photographer, an owner of several tiny businesses. 8 of 10 are owners.",
+   "situation": "The product works for them; some have used it for a decade or more. They are being moved, not choosing to move.",
+   "trigger": "Forced change (4 of 10: expiring subscription, a copy that can no longer be validated, pressure to go online), a rising desktop subscription (2 of 10).",
+   "what_they_want": "Desktop or locally held software (8 of 10), a fixed cost (3 of 10 ask low price, 2 of 10 want no subscription), the specific functions they rely on: class tracking, estimates and purchase orders, custom documents built from invoices.",
+   "what_they_reject": "The vendor's online product, on lost functions and bad reviews (3 of 10 say so).",
+   "price_sense": "1,150 USD a year is called too much by one; another grosses under 20,000 USD a year and needs something tiny.",
+   "urgency": "Deadline-driven for 4 of 10; the rest will sit until forced.",
+   "how_to_win": "Publish a function-by-function parity list against the desktop product, offer a file import, and price as a fixed annual or one-off fee. Speak to the fear of losing functions before anything else.",
+   "lead_ids": [
+    {
+     "lead_id": "C2-0403",
+     "reply_channel": "reply_in_thread_no_dm"
+    },
+    {
+     "lead_id": "X-0040",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-4004",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-0240",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-0110",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-0022",
+     "reply_channel": "late_reply_answer_only"
+    }
+   ]
+  },
+  {
+   "name": "Many-company operators",
+   "size": "9 of 154 (6%)",
+   "who": "Property managers and syndicators, family offices, construction and hospitality groups, and accounting firms holding many client files. Split evenly: 3 owners, 3 in-house finance, 3 bookkeepers or firms.",
+   "situation": "Between 2 and 'thousands' of entities, each a separate file today. 7 of 9 are on a QuickBooks product; 1 on Xero.",
+   "trigger": "Growth (5 of 9): more entities, a bookkeeper at capacity, intercompany entries keyed twice.",
+   "what_they_want": "Many entities in one system (9 of 9), a price that does not multiply per entity (5 of 9), combined reports (2 of 9), payroll (2 of 9).",
+   "what_they_reject": "Per-file online pricing; the large ERP names for long rollouts and cost (1 post, a small signal, but explicit).",
+   "price_sense": "The best-documented in the set: 6 of 9 give a figure or entity count. Anchors are 140 USD a month per entity, 400 USD a month and about 2,000 USD a year for the larger edition.",
+   "urgency": "Medium to high; 6 of 9 are switching, 1 has already decided on the vendor's own enterprise product.",
+   "how_to_win": "One price for the group, a consolidated report in the demo, intercompany entered once, and a rollout measured in weeks. A calculator ('25 entities costs you X today') would speak their language.",
+   "lead_ids": [
+    {
+     "lead_id": "C2-5355",
+     "reply_channel": "public_reply"
+    },
+    {
+     "lead_id": "L-R-0255",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-4195",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "L-R-0053",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-3503",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-1902",
+     "reply_channel": "late_reply_answer_only"
+    }
+   ]
+  },
+  {
+   "name": "Invoice-only minimalists",
+   "size": "17 of 154 (11%)",
+   "who": "Freelancers, side-job workers, small shops and service businesses; 12 of 17 are owners.",
+   "situation": "They do not want accounting. They want to bill a client and be paid. Several invoice a handful of times a year. 5 of the 17 are thin posts.",
+   "trigger": "Mostly none stated (8 of 17); late payers (2); paying a subscription that feels out of scale (2); a blocked payment approval after a full migration (1).",
+   "what_they_want": "Payment directly on the invoice (5 of 17), free (4 of 17), reminders for late payers (3 of 17), fit outside the US (3 of 17), deposits and part-payments tracked (2 of 17).",
+   "what_they_reject": "Monthly subscriptions, forced accounts, tools built for US freelancers.",
+   "price_sense": "15 to 30 USD a month is called too much for basic invoices; 40 USD a month is being paid for a few invoices a year; one wants a fraction of a known invoicing brand's price.",
+   "urgency": "Low; easy to win, low value each.",
+   "how_to_win": "Pay per invoice or free with a card fee, no account needed to send the first one, a pay button on the invoice, automatic reminders. Good entry product, weak standalone business.",
+   "lead_ids": [
+    {
+     "lead_id": "C2-5610",
+     "reply_channel": "reply_in_thread_no_dm"
+    },
+    {
+     "lead_id": "L-R-0604",
+     "reply_channel": "reply_in_thread_no_dm"
+    },
+    {
+     "lead_id": "C2-4912",
+     "reply_channel": "help_only"
+    },
+    {
+     "lead_id": "X-0046",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "L-R-0565",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-3197",
+     "reply_channel": "late_reply_answer_only"
+    }
+   ]
+  },
+  {
+   "name": "Owners who want simple books",
+   "size": "34 of 154 (22%): 11 brand-new businesses and 23 established small owners",
+   "who": "Solo practices, a cafe, a farm, a restaurant, a small manufacturer, a consultant; 28 of 34 are owners. 6 of the 34 are thin posts.",
+   "situation": "No accounting background. Running on spreadsheets, paper or nothing. Often about to meet, or already using, an outside accountant.",
+   "trigger": "Starting a business (10 of 34), growth (4), being behind on the books (3), nothing stated (9). 2 posts were set off by their bank offering books inside the bank account.",
+   "what_they_want": "Simple (16 of 34), low price (8 of 34), reports they can hand to an accountant or read themselves (5 of 34), local tax fit (4 of 34).",
+   "what_they_reject": "Software that feels heavy for the need; one considers going back to manual books because no tool handles retainer invoices.",
+   "price_sense": "Vague: keep overheads low. One pays 349 USD a month for a books-and-tax service and is tempted by 35 USD a month from the bank.",
+   "urgency": "Tax time is the real deadline; 5 of 34 voice a fear of getting taxes wrong.",
+   "how_to_win": "A set-up path by business type ('books for a solo practice in 20 minutes'), a plain answer on tax, and an accountant hand-off pack. They shortlist the three best-known brands by default, so you have to be found by trade, not by category.",
+   "lead_ids": [
+    {
+     "lead_id": "C2-5585",
+     "reply_channel": "public_reply"
+    },
+    {
+     "lead_id": "C2-5419",
+     "reply_channel": "help_only"
+    },
+    {
+     "lead_id": "C2-5290",
+     "reply_channel": "help_only"
+    },
+    {
+     "lead_id": "C2-4424",
+     "reply_channel": "reply_in_thread_no_dm"
+    },
+    {
+     "lead_id": "C2-4895",
+     "reply_channel": "help_only"
+    },
+    {
+     "lead_id": "C2-0720",
+     "reply_channel": "late_reply_answer_only"
+    }
+   ]
+  },
+  {
+   "name": "Payout untanglers",
+   "size": "13 of 154 (8%)",
+   "who": "Online sellers on store and marketplace platforms, a subscription business, a short-let co-host; 11 of 13 are owners.",
+   "situation": "Money arrives as one net deposit that bundles many orders, after the platform has already deducted its charges and any money returned to customers. The ledger shows a number they cannot explain.",
+   "trigger": "Repeated manual matching (8 of 13), a tax return falling due (2), a connector that shut down (1), a store about to launch (1).",
+   "what_they_want": "A connector into the ledger they already have (8 of 13), profit per order or per product (3 of 13), a split of what is inside a payout (2 of 13).",
+   "what_they_reject": "Changing ledgers (only 1 of 13 is weighing that). One fears a sync that alters months already closed.",
+   "price_sense": "No figures at all in 13 posts. Price is not the topic; accuracy is.",
+   "urgency": "Steady; it hurts every week or month.",
+   "how_to_win": "Show one real payout broken into its lines and posted correctly, state how closed months are protected, and name the marketplaces covered. Local tax rules (margin schemes, India's sales tax returns) are an opening: 2 of 13.",
+   "lead_ids": [
+    {
+     "lead_id": "C2-0475",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-4651",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-3907",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-4815",
+     "reply_channel": "help_only"
+    },
+    {
+     "lead_id": "C2-1671",
+     "reply_channel": "late_reply_answer_only"
+    },
+    {
+     "lead_id": "C2-4612",
+     "reply_channel": "late_reply_answer_only"
+    }
+   ]
+  },
+  {
+   "name": "Finance teams at month-end",
+   "size": "15 of 154 (10%)",
+   "who": "Controllers, accounting managers, an in-house tax lead, a payroll professional. All 15 are in-house finance staff.",
+   "situation": "A real ledger is in place (3 name a mid-market ERP). The work around it (reconciliations, accruals, lease schedules, revenue schedules, review notes) lives in spreadsheets.",
+   "trigger": "Ongoing manual work (7 of 15), an auditor's question (2), AI interest or pressure from above (3).",
+   "what_they_want": "Automation they can review (4 of 15), a tool sized for a small team (1, explicit), lease handling that survives changes (2), peers' real experience (1).",
+   "what_they_reject": "Tools built for teams twice their size; revenue tools seen as overpriced; add-ons that prove to be only a checklist (2 of 15 doubt there is a real gain).",
+   "price_sense": "No figures. One says the specialist tools cost far too much.",
+   "urgency": "Tied to year-end and audit for 3 of 15.",
+   "how_to_win": "Proof from a team of the same size, a narrow starting job (leases, or one reconciliation), and an honest answer on what the AI does and what a person still signs off. 4 of the 15 are pain posts: help only, no pitch.",
+   "lead_ids": [
+    {
+     "lead_id": "C2-5341",
+     "reply_channel": "reply_in_thread_no_dm"
+    },
+    {
+     "lead_id": "C2-5331",
+     "reply_channel": "reply_in_thread_no_dm"
+    },
+    {
+     "lead_id": "C2-5285",
+     "reply_channel": "help_only"
+    },
+    {
+     "lead_id": "C2-5225",
+     "reply_channel": "help_only"
+    },
+    {
+     "lead_id": "C2-4923",
+     "reply_channel": "help_only"
+    },
+    {
+     "lead_id": "L-R-0590",
+     "reply_channel": "late_reply_answer_only"
+    }
+   ]
+  },
+  {
+   "name": "Bookkeeper swappers",
+   "size": "8 of 154 (5%); 7 of the 8 are from the last 30 days",
+   "who": "Owners (6 of 8) who pay a bookkeeper or do the books themselves and have just seen AI do it for someone else; plus one staff member whose boss is pushing an AI platform.",
+   "situation": "Curious and half-convinced. They ask how much setup it took, whether it copes with several locations, whether it can catch up past years.",
+   "trigger": "Seeing an AI result elsewhere (4 of 8); a backlog (1); tax-season pain (1); a push from a manager (1).",
+   "what_they_want": "The work done (7 of 8), with a way to undo mistakes and cover earlier years (1, explicit and well-informed).",
+   "what_they_reject": "One sceptic lists what AI cannot fix: customers who pay by cheque, suppliers without email, one-word invoices. One dropped an AI-native ledger for lacking past-year entry.",
+   "price_sense": "No figures; the anchor is the bookkeeper's fee, not a software price.",
+   "urgency": "High right now (5 of 8 are open to a public reply), but untested: this is a days-old cluster.",
+   "how_to_win": "Answer the setup question plainly, show the review-and-undo step, offer past-year catch-up as a named service, and be honest about what still needs a person.",
+   "lead_ids": [
+    {
+     "lead_id": "C2-5622",
+     "reply_channel": "public_reply"
+    },
+    {
+     "lead_id": "C2-5598",
+     "reply_channel": "public_reply"
+    },
+    {
+     "lead_id": "C2-5479",
+     "reply_channel": "public_reply"
+    },
+    {
+     "lead_id": "C2-5477",
+     "reply_channel": "public_reply"
+    },
+    {
+     "lead_id": "C2-5316",
+     "reply_channel": "reply_in_thread_no_dm"
+    },
+    {
+     "lead_id": "C2-5353",
+     "reply_channel": "help_only"
+    }
+   ]
+  }
+ ],
+ "outside_the_eight_segments": "34 of 154: bookkeepers and accounting firms choosing tools for client work (10; half involve AI, 3 are about reading bank statements from PDFs), add-on seekers who keep their ledger (10), filing-deadline buyers for specific tax forms and UK company filings (7; 3 set off by a free official or employer-provided option ending), nonprofits (5; 4 ask low price, 3 ask nonprofit fit), and 2 mis-tagged posts.",
+ "switching_map": {
+  "products": [
+   {
+    "product": "QuickBooks (edition not stated)",
+    "leaving": "14 of 154",
+    "reasons": [
+     {
+      "reason": "Price rise or price",
+      "posts": 5
+     },
+     {
+      "reason": "Bad support",
+      "posts": 2
+     },
+     {
+      "reason": "Anger at the vendor",
+      "posts": 2
+     },
+     {
+      "reason": "Errors or backlog at tax time",
+      "posts": 2
+     },
+     {
+      "reason": "Not stated",
+      "posts": 3
+     }
+    ],
+    "candidates": [
+     {
+      "name": "Aplos",
+      "posts": 1
+     },
+     {
+      "name": "Patriot",
+      "posts": 1
+     },
+     {
+      "name": "An AI-native ledger (Kick), with a backup tool",
+      "posts": 1
+     },
+     {
+      "name": "AI accounting software or hiring an accountant",
+      "posts": 1
+     }
+    ],
+    "undecided": "11 of 14 name no alternative",
+    "what_would_have_kept_them": "A held price and reachable support. 1 post says plainly they were not looking until the latest increase."
+   },
+   {
+    "product": "QuickBooks Desktop",
+    "leaving": "11 of 154",
+    "reasons": [
+     {
+      "reason": "Forced: expiring, unvalidated or end-of-life copy",
+      "posts": 4
+     },
+     {
+      "reason": "Too many company files for the pricing",
+      "posts": 4
+     },
+     {
+      "reason": "Rising desktop subscription",
+      "posts": 2
+     },
+     {
+      "reason": "Hosting set-up blocks AI access",
+      "posts": 1
+     }
+    ],
+    "candidates": [
+     {
+      "name": "The same vendor's online product (mostly weighed and rejected)",
+      "posts": 6
+     },
+     {
+      "name": "SlowBooks Pro (open source)",
+      "posts": 2
+     },
+     {
+      "name": "The same vendor's enterprise products",
+      "posts": 2
+     },
+     {
+      "name": "Akaunting, Manager",
+      "posts": 1
+     }
+    ],
+    "undecided": "2 of 11 name nothing; 4 of 11 name only the same vendor's products",
+    "what_would_have_kept_them": "Being left alone on a fixed-cost desktop copy. Most were content with the product."
+   },
+   {
+    "product": "QuickBooks Online",
+    "leaving": "6 of 154",
+    "reasons": [
+     {
+      "reason": "Cost out of scale with use or revenue",
+      "posts": 2
+     },
+     {
+      "reason": "Hard to use",
+      "posts": 1
+     },
+     {
+      "reason": "No longer fits, going back to desktop",
+      "posts": 1
+     },
+     {
+      "reason": "Not stated",
+      "posts": 2
+     }
+    ],
+    "candidates": [
+     {
+      "name": "Nonprofit tools (Monkeypod, eKYROS, Aplos)",
+      "posts": 1
+     },
+     {
+      "name": "Wave",
+      "posts": 1
+     },
+     {
+      "name": "QuickBooks Desktop",
+      "posts": 1
+     }
+    ],
+    "undecided": "3 of 6",
+    "what_would_have_kept_them": "A tier for very light use. Small signal: 6 posts."
+   },
+   {
+    "product": "Xero",
+    "leaving": "2 of 154 (small signal)",
+    "reasons": [
+     {
+      "reason": "No consolidation or currency revaluation for a multinational",
+      "posts": 1
+     },
+     {
+      "reason": "Marketplace reconciliation painful",
+      "posts": 1
+     }
+    ],
+    "candidates": [
+     {
+      "name": "NetSuite and Sage (both rejected on rollout time and cost)",
+      "posts": 1
+     },
+     {
+      "name": "QuickBooks",
+      "posts": 1
+     }
+    ],
+    "undecided": "0 of 2",
+    "what_would_have_kept_them": "Group consolidation; a dependable marketplace feed."
+   },
+   {
+    "product": "Spreadsheets, Excel or manual books",
+    "leaving": "5 of 154 are tagged as leaving; 14 of 154 run on spreadsheets or paper today",
+    "reasons": [
+     {
+      "reason": "Volume outgrew it (leases, close tasks, client statements)",
+      "posts": 3
+     },
+     {
+      "reason": "No accounting background",
+      "posts": 1
+     },
+     {
+      "reason": "Not stated",
+      "posts": 1
+     }
+    ],
+    "candidates": [
+     {
+      "name": "General AI assistants",
+      "posts": 1
+     },
+     {
+      "name": "A close task manager in an existing finance suite",
+      "posts": 1
+     }
+    ],
+    "undecided": "2 of 5; 1 is thinking of going back to manual books",
+    "what_would_have_kept_them": "Nothing; these are growth moves."
+   }
+  ],
+  "flows": [
+   {
+    "from": "QuickBooks Desktop",
+    "to": "QuickBooks Online (considered, mostly rejected)",
+    "posts": 6
+   },
+   {
+    "from": "QuickBooks Desktop",
+    "to": "Intuit enterprise products",
+    "posts": 2
+   },
+   {
+    "from": "QuickBooks Desktop",
+    "to": "SlowBooks Pro",
+    "posts": 2
+   },
+   {
+    "from": "QuickBooks (any)",
+    "to": "Aplos",
+    "posts": 2
+   },
+   {
+    "from": "QuickBooks Online",
+    "to": "QuickBooks Desktop",
+    "posts": 1
+   },
+   {
+    "from": "QuickBooks Online",
+    "to": "Wave",
+    "posts": 1
+   },
+   {
+    "from": "Xero",
+    "to": "QuickBooks",
+    "posts": 1
+   },
+   {
+    "from": "Sage 50 plus old QuickBooks Desktop",
+    "to": "QuickBooks Online or Xero",
+    "posts": 1
+   },
+   {
+    "from": "Puzzle",
+    "to": "Mercury Books",
+    "posts": 1
+   },
+   {
+    "from": "Collective",
+    "to": "Mercury Books",
+    "posts": 1
+   },
+   {
+    "from": "FloQast",
+    "to": "BlackLine",
+    "posts": 1
+   }
+  ],
+  "note": "The displacement tool, which counts across every market and not only this one, reports 26 posts leaving QuickBooks with 1 naming Xero as the destination, 11 leaving the Desktop edition with no destination in most, 2 leaving Xero, and none tagged as leaving spreadsheets. It agrees with the hand count: the destination is missing."
+ },
+ "triggers": [
+  {
+   "trigger": "No event stated (a general ask)",
+   "posts": 43,
+   "what_they_do_next": "Ask what others use; 22 of 43 name no product."
+  },
+  {
+   "trigger": "Repeated manual work finally annoys them",
+   "posts": 27,
+   "what_they_do_next": "Ask whether a tool exists; 20 of 27 name none. They rarely think of changing ledger."
+  },
+  {
+   "trigger": "Starting a business or a finance function",
+   "posts": 15,
+   "what_they_do_next": "List the three best-known brands and ask which is simplest; 10 of 14 new-business posts are still only looking."
+  },
+  {
+   "trigger": "Price: a rise (6) or a cost out of scale (6)",
+   "posts": 12,
+   "what_they_do_next": "All 6 rise-triggered posts say they are switching, yet 4 of the 6 name no alternative."
+  },
+  {
+   "trigger": "AI: saw it work elsewhere (8), pressure from above (2)",
+   "posts": 10,
+   "what_they_do_next": "Ask how it was set up and whether it is safe; 3 name a general AI assistant, not an accounting product."
+  },
+  {
+   "trigger": "Growth: more entities, staff or product lines",
+   "posts": 9,
+   "what_they_do_next": "5 of 9 turn into a many-company search; 4 of 9 are switching."
+  },
+  {
+   "trigger": "Tax deadline or a filing rule change",
+   "posts": 8,
+   "what_they_do_next": "Compare doing it themselves with paying a filing service."
+  },
+  {
+   "trigger": "Forced off a product (expiry, validation, end of life)",
+   "posts": 6,
+   "what_they_do_next": "First look at the same vendor's online product, then reject it; 5 of 6 are switching."
+  },
+  {
+   "trigger": "Behind on the books",
+   "posts": 6,
+   "what_they_do_next": "Look for catch-up help: past-year entry, reading old statements from PDFs."
+  },
+  {
+   "trigger": "A tool or free service went away",
+   "posts": 4,
+   "what_they_do_next": "Ask for the like-for-like replacement, at the same price (often free). Small signal."
+  },
+  {
+   "trigger": "Bad support or usability",
+   "posts": 5,
+   "what_they_do_next": "Leave in anger; 3 of 3 support-triggered posts name no alternative. Small signal."
+  },
+  {
+   "trigger": "Auditor's question",
+   "posts": 2,
+   "what_they_do_next": "Look for a specialist tool before next year-end. Small signal."
+  },
+  {
+   "trigger": "The bank now offers books",
+   "posts": 2,
+   "what_they_do_next": "Consider moving books into the bank they already use. Small signal, but a new kind of rival."
+  },
+  {
+   "trigger": "Other single cases (late payers 2, a retiring in-house expert 1, relying on an outside accountant 1, a blocked payment approval 1, a free licence ending 1)",
+   "posts": 6,
+   "what_they_do_next": "Varies; each is a small signal."
+  }
+ ],
+ "objections": [
+  {
+   "objection": "I will get my taxes wrong",
+   "posts": 7,
+   "the_fear_behind_it": "A penalty or a mess at year-end, from people with no accounting training.",
+   "answer_that_works": "Inferred from what they ask for (replies are not in the data): show exactly which tax figures the product produces and what the accountant still does."
+  },
+  {
+   "objection": "Is it even worth paying for?",
+   "posts": 6,
+   "the_fear_behind_it": "A monthly bill for something used rarely, or by a business with almost no income.",
+   "answer_that_works": "A free or pay-per-use tier with a clear line where paying starts to make sense. Two of these ask outright whether anyone pays."
+  },
+  {
+   "objection": "Moving will make a mess",
+   "posts": 6,
+   "the_fear_behind_it": "Lost history, broken invoice numbering, a clean-up job after import, many client files to move.",
+   "answer_that_works": "A stated list of what carries over, including invoice number sequence and past years; one asks a builder exactly that."
+  },
+  {
+   "objection": "The AI will make mistakes I do not catch",
+   "posts": 4,
+   "the_fear_behind_it": "Wrong books with no trail; one already saw general assistants drop entries.",
+   "answer_that_works": "A review step, a rollback, and an audit trail. The most informed post asks for precisely these."
+  },
+  {
+   "objection": "I will pick the wrong one; there is too much noise",
+   "posts": 6,
+   "the_fear_behind_it": "Sunk time and a second migration; a board or boss to answer to.",
+   "answer_that_works": "Evidence from users like them: 6 of 154 ask for real experience from similar companies before deciding."
+  },
+  {
+   "objection": "It is built for someone bigger than me",
+   "posts": 4,
+   "the_fear_behind_it": "Paying for and learning a tool sized for a larger team or heavier use.",
+   "answer_that_works": "A named small-team or solo set-up and a customer of the same size."
+  },
+  {
+   "objection": "The online version does less",
+   "posts": 3,
+   "the_fear_behind_it": "Losing functions they rely on daily after a forced move.",
+   "answer_that_works": "A parity list against the desktop product, function by function."
+  },
+  {
+   "objection": "Will this really add anything over what I have?",
+   "posts": 3,
+   "the_fear_behind_it": "Paying for an upgrade or add-on that turns out to be cosmetic.",
+   "answer_that_works": "A concrete before-and-after for one task; state which plan includes the feature. Small signal."
+  },
+  {
+   "objection": "Is this licence or vendor legitimate?",
+   "posts": 3,
+   "the_fear_behind_it": "A copy that stops activating, or a tool with no user community.",
+   "answer_that_works": "Visible users and a clear licence. Small signal."
+  },
+  {
+   "objection": "I will be locked in",
+   "posts": 2,
+   "the_fear_behind_it": "Exports held back; getting too deep before finding the limits.",
+   "answer_that_works": "Full export without an account wall. Small signal."
+  }
+ ],
+ "decision_criteria": {
+  "ranked": [
+   {
+    "criterion": "Low price or free",
+    "posts": 41,
+    "note": "35 low price, 7 free (1 both). Heaviest among nonprofits (4 of 5), filing buyers (5 of 7), many-company operators (5 of 9)."
+   },
+   {
+    "criterion": "Connects to what they already use",
+    "posts": 23,
+    "note": "8 of 13 payout untanglers, 7 of 10 add-on seekers."
+   },
+   {
+    "criterion": "Simple for a non-accountant",
+    "posts": 21,
+    "note": "16 of the 34 small owners."
+   },
+   {
+    "criterion": "AI or automation does the work",
+    "posts": 18,
+    "note": "13 of the 18 are from the last 30 days."
+   },
+   {
+    "criterion": "Fits my country's rules",
+    "posts": 13,
+    "note": "UK 5, India 3, Canada 3, Australia 1, 1 general. The US-first default is a recurring complaint."
+   },
+   {
+    "criterion": "Several companies in one system",
+    "posts": 10,
+    "note": "Always paired with a price complaint or a reporting need."
+   },
+   {
+    "criterion": "Desktop or locally held",
+    "posts": 9,
+    "note": "See headline finding 3."
+   },
+   {
+    "criterion": "Reports I can read or hand over",
+    "posts": 9,
+    "note": ""
+   },
+   {
+    "criterion": "Accuracy",
+    "posts": 7,
+    "note": "Strongest among bookkeepers reading statements (3 of 10)."
+   },
+   {
+    "criterion": "Payment on the invoice",
+    "posts": 6,
+    "note": "The one feature free-seekers will not give up."
+   },
+   {
+    "criterion": "Proof from users like me",
+    "posts": 6,
+    "note": ""
+   },
+   {
+    "criterion": "My accountant can work with it",
+    "posts": 5,
+    "note": "Small in count, but it is a veto: includes 1 where a free tier is ruled out because it has no accountant login."
+   }
+  ],
+  "stated_vs_real": "Price is asked for most (41 of 154), but the posts show something else deciding. QuickBooks leavers ask for cheaper in 12 of 31 posts, yet the blockers they describe are functions (class tracking, many entities, documents built from invoices), accountant acceptance and the move itself; one has looked for over a year without switching. New owners ask for 'simple' (16 of 34) and then shortlist the three largest brands, which they also call heavy. Free-seekers ask for free and in the same breath require card payment on the invoice (4 of 41), which is not free to provide. Many-company buyers ask for affordable, but every one of the 9 first requires entities in one place. In short: price starts the search, a specific function or a trusted person ends it."
+ },
+ "language": {
+  "buyer_terms": [
+   {
+    "term": "software",
+    "posts": 29
+   },
+   {
+    "term": "using",
+    "posts": 27
+   },
+   {
+    "term": "tool",
+    "posts": 22
+   },
+   {
+    "term": "invoice",
+    "posts": 21
+   },
+   {
+    "term": "AI",
+    "posts": 16
+   },
+   {
+    "term": "switch",
+    "posts": 15
+   },
+   {
+    "term": "desktop",
+    "posts": 14
+   },
+   {
+    "term": "recommend",
+    "posts": 14
+   },
+   {
+    "term": "taxes",
+    "posts": 13
+   },
+   {
+    "term": "track",
+    "posts": 12
+   },
+   {
+    "term": "online",
+    "posts": 11
+   },
+   {
+    "term": "accountant",
+    "posts": 10
+   },
+   {
+    "term": "alternative",
+    "posts": 9
+   },
+   {
+    "term": "free",
+    "posts": 9
+   },
+   {
+    "term": "worth",
+    "posts": 8
+   },
+   {
+    "term": "Excel",
+    "posts": 8
+   },
+   {
+    "term": "profit",
+    "posts": 8
+   },
+   {
+    "term": "books",
+    "posts": 7
+   },
+   {
+    "term": "bookkeeper",
+    "posts": 6
+   }
+  ],
+  "counting_note": "Counted over the 300-character excerpts of all 154 posts, so these undercount.",
+  "vendor_terms_buyers_do_not_use": "Found in 0 of 154 excerpts: cloud, real-time, dashboard, insights, seamless, all-in-one, AI-powered, financial operations, payout (sellers describe the deposit instead). Found in 1 or 2: workflow, streamline, platform, ERP, general ledger, migrate (buyers say switch or move, 15 and 4).",
+  "phrasing_advice": "Write the way they ask: as a question to peers about which tool they use, whether something is worth the money, and how to keep track of money in and money out. Say 'online' and 'desktop', not cloud and on-premise. Say 'switch', not migrate. Say 'your accountant', not stakeholder. Name the trade (photographer, contractor, therapist, property manager) and the count (25 companies, 30 clients a year), because that is how they describe themselves. For sellers, describe the deposit that covers many orders rather than using a category name."
+ },
+ "money": {
+  "price_points": [
+   {
+    "figure": "15 to 30 USD a month",
+    "refers_to": "What basic invoicing tools charge; judged too much (C2-5610)"
+   },
+   {
+    "figure": "40 USD a month",
+    "refers_to": "Pays now, for a few invoices a year (C2-1726)"
+   },
+   {
+    "figure": "60 USD a month more than four years ago",
+    "refers_to": "Size of the rise that set off a switch (C2-0108)"
+   },
+   {
+    "figure": "140 USD a month",
+    "refers_to": "Pays now for one entity on the online product (C2-1732)"
+   },
+   {
+    "figure": "400 USD a month",
+    "refers_to": "Quote for the larger edition to cover a second entity (C2-1732)"
+   },
+   {
+    "figure": "1,150 USD a year",
+    "refers_to": "Desktop subscription now; judged too much (C2-1745)"
+   },
+   {
+    "figure": "About 2,000 USD a year",
+    "refers_to": "Larger desktop edition, the cheaper of two bad options (C2-1902)"
+   },
+   {
+    "figure": "349 USD a month against 35 USD a month",
+    "refers_to": "Pays now for books-and-tax service; the bank's books product as the alternative (C2-1708)"
+   },
+   {
+    "figure": "Under 20,000 USD and at most 10,000 a year",
+    "refers_to": "Business income, given to explain why paying makes no sense (C2-0022, C2-2124)"
+   }
+  ],
+  "anchors": "What they paid before the rise; the vendor's own next edition; the cost multiplied per entity; a human bookkeeper's fee (AI posts); free official filing services that have closed; a document template plus a payment app; and their own income. No post compares against a rival's list price except one that cites a known invoicing brand.",
+  "willingness": "Unknown in figures: 0 of 154 state what they would pay. What the posts support: light users resist any monthly fee; many-company operators accept real money but not multiplied per entity; in-house finance teams do not discuss price except to call specialist tools overpriced (1 post); AI-curious owners compare with a person's fee, which sets a much higher ceiling than software prices. The market summary also lists three amounts (about 38 a month, 1,900, 10 to 15 thousand) that fall outside the excerpts, so they could not be attributed.",
+  "by_segment": [
+   {
+    "segment": "Invoice-only minimalists",
+    "note": "7 of 17 mention price; ceiling looks below 15 USD a month or per-use."
+   },
+   {
+    "segment": "Many-company operators",
+    "note": "6 of 9 give figures or counts; pain is the multiplier, not the base price."
+   },
+   {
+    "segment": "Desktop holdouts",
+    "note": "2 of 10 give figures; want fixed or one-off cost."
+   },
+   {
+    "segment": "QuickBooks walk-outs",
+    "note": "1 of 14 gives a figure; anger at rises rather than a budget."
+   },
+   {
+    "segment": "Owners who want simple books",
+    "note": "4 of 34; 'keep costs low' with no number."
+   },
+   {
+    "segment": "Payout untanglers, finance teams, bookkeeper swappers",
+    "note": "0 figures in 36 posts."
+   }
+  ]
+ },
+ "stack": [
+  {
+   "tool": "QuickBooks (all editions)",
+   "posts": 51,
+   "role": "already used"
+  },
+  {
+   "tool": "Spreadsheets, Excel or paper",
+   "posts": 14,
+   "role": "already used"
+  },
+  {
+   "tool": "Xero",
+   "posts": 13,
+   "role": "already used (7), considered (5)"
+  },
+  {
+   "tool": "Claude",
+   "posts": 7,
+   "role": "considered or already used as a bookkeeping helper"
+  },
+  {
+   "tool": "NetSuite",
+   "posts": 6,
+   "role": "already used (3), considered and rejected (1), integration needed"
+  },
+  {
+   "tool": "Shopify",
+   "posts": 6,
+   "role": "integration needed"
+  },
+  {
+   "tool": "Wave",
+   "posts": 4,
+   "role": "considered"
+  },
+  {
+   "tool": "Stripe",
+   "posts": 3,
+   "role": "integration needed"
+  },
+  {
+   "tool": "Intuit Enterprise Suite",
+   "posts": 3,
+   "role": "considered"
+  },
+  {
+   "tool": "Mercury (bank and its books product)",
+   "posts": 2,
+   "role": "already used, books considered"
+  },
+  {
+   "tool": "Link My Books, A2X, MyWorks",
+   "posts": 3,
+   "role": "considered"
+  },
+  {
+   "tool": "Aplos",
+   "posts": 2,
+   "role": "considered"
+  },
+  {
+   "tool": "FloQast",
+   "posts": 2,
+   "role": "already used"
+  },
+  {
+   "tool": "ChatGPT",
+   "posts": 2,
+   "role": "considered, found unreliable for statements"
+  },
+  {
+   "tool": "Zoho Books",
+   "posts": 2,
+   "role": "already used, considered"
+  },
+  {
+   "tool": "Sage (various)",
+   "posts": 4,
+   "role": "already used (2), considered (2)"
+  },
+  {
+   "tool": "Ramp",
+   "posts": 2,
+   "role": "considered"
+  },
+  {
+   "tool": "A payroll service",
+   "posts": 4,
+   "role": "integration needed"
+  }
+ ],
+ "whitespace": [
+  {
+   "need": "Many small companies in one system at a flat price, live in weeks",
+   "posts": 10,
+   "who": "Property, family office, construction and hospitality groups; firms with many client files",
+   "why_unserved": "Small-business products charge per entity; ERP products take months and cost far more. Buyers describe exactly this gap.",
+   "idea": "A 'group' plan priced by organisation, with consolidated reports and one-entry intercompany."
+  },
+  {
+   "need": "A desktop-like, fixed-cost product with full parity for long-time desktop users",
+   "posts": 9,
+   "who": "Trades, small manufacturers, micro-businesses",
+   "why_unserved": "The incumbent is steering them online; alternatives named are open-source projects or old licences.",
+   "idea": "A locally held or offline-capable edition with a file import and a parity checklist."
+  },
+  {
+   "need": "Past-year catch-up, including reading old bank statements from PDFs accurately",
+   "posts": 9,
+   "who": "Owners behind on books (6 backlog-triggered) and bookkeepers on client clean-ups (3 statement posts)",
+   "why_unserved": "Bank feeds do not reach back; general AI assistants drop entries; an AI-native ledger refused past years.",
+   "idea": "A catch-up product or service: upload statements, get checked entries for prior years."
+  },
+  {
+   "need": "Invoicing with payment for people who invoice rarely",
+   "posts": 6,
+   "who": "Side businesses, micro-shops",
+   "why_unserved": "Everything is a monthly plan.",
+   "idea": "Pay per paid invoice, no monthly fee."
+  },
+  {
+   "need": "Country-specific fit outside the US",
+   "posts": 13,
+   "who": "UK small companies after the free filing route closed (3), India sellers and freelancers (3), Canada (3)",
+   "why_unserved": "Tools read as US-first; local filing steps are bolted on.",
+   "idea": "Country landing pages that start from the local filing obligation, not from features."
+  },
+  {
+   "need": "AI bookkeeping with review, undo and an audit trail",
+   "posts": 4,
+   "who": "Informed owners and finance staff",
+   "why_unserved": "Buyers reach for general assistants (7 posts name one) because accounting products do not show their controls.",
+   "idea": "Lead the product page with the control steps. Small signal on the explicit ask, larger on the direction (24 AI posts)."
+  },
+  {
+   "need": "Close tools for a team of two or three",
+   "posts": 2,
+   "who": "Accounting managers at mid-size firms",
+   "why_unserved": "Products are sized and priced for larger teams.",
+   "idea": "A cut-down edition. Small signal."
+  },
+  {
+   "need": "Retainer invoices, reimbursed expenses kept out of income, documents derived from invoices",
+   "posts": 3,
+   "who": "Service and manufacturing micro-businesses",
+   "why_unserved": "Niche functions dropped by simpler tools.",
+   "idea": "Feature pages for each. Small signals, one post each."
+  }
+ ],
+ "momentum": {
+  "base": "84 posts over the latest 30 days against 70 in the 60 before. Because pain posts only recently entered curation, comparisons below exclude them where stated (70 against 68).",
+  "rising": [
+   {
+    "what": "AI involved",
+    "latest_30": "14 of 70 (pain excluded)",
+    "prior_60": "7 of 68",
+    "trust": "Moderate: doubled on a base of 21, and 4 bookkeeper-replacement posts arrived within 2 days, which may be one conversation."
+   },
+   {
+    "what": "QuickBooks walk-outs",
+    "latest_30": "9 of 70 (pain excluded)",
+    "prior_60": "3 of 68",
+    "trust": "Low to moderate: 12 posts; fits a recent price announcement mentioned in 1 post, but could be where curation looked."
+   },
+   {
+    "what": "Invoice-only asks",
+    "latest_30": "10 of 70 (pain excluded)",
+    "prior_60": "5 of 68",
+    "trust": "Low: 5 of the 17 are thin posts."
+   }
+  ],
+  "falling": [
+   {
+    "what": "Tax-deadline triggers",
+    "latest_30": "1 of 84",
+    "prior_60": "5 of 70",
+    "trust": "Low: 6 posts; likely seasonal."
+   },
+   {
+    "what": "Simple-books owners",
+    "latest_30": "14 of 84",
+    "prior_60": "20 of 70",
+    "trust": "Low: may reflect curation moving to other sources."
+   },
+   {
+    "what": "Payout untanglers",
+    "latest_30": "5 of 84",
+    "prior_60": "8 of 70",
+    "trust": "Low: 13 posts."
+   }
+  ],
+  "flat": "Low-price asks (18 of 84 against 17 of 70), integration asks (12 against 11), many-company asks (5 against 5).",
+  "verdict": "Only the AI rise is on a base large enough to take seriously, and even that is one month of a curated sample. Nothing here proves market growth."
+ },
+ "versus_baselines": {
+  "table": [
+   {
+    "measure": "Switching",
+    "accounting": "45 of 154 (29%)",
+    "payroll": "27 of 69 (39%)",
+    "payments": "103 of 378 (27%)",
+    "crm": "19 of 118 (16%)"
+   },
+   {
+    "measure": "Comparing options",
+    "accounting": "33 of 154 (21%)",
+    "payroll": "18 of 69 (26%)",
+    "payments": "133 of 378 (35%)",
+    "crm": "42 of 118 (36%)"
+   },
+   {
+    "measure": "Ready to buy",
+    "accounting": "0 of 154",
+    "payroll": "4 of 69",
+    "payments": "4 of 378",
+    "crm": "4 of 118"
+   },
+   {
+    "measure": "Price comes up",
+    "accounting": "26 of 154 (17%)",
+    "payroll": "12 of 69 (17%)",
+    "payments": "27 of 378 (7%)",
+    "crm": "26 of 118 (22%)"
+   },
+   {
+    "measure": "Needs it now",
+    "accounting": "13 of 154 (8%)",
+    "payroll": "3 of 69 (4%)",
+    "payments": "60 of 378 (16%)",
+    "crm": "12 of 118 (10%)"
+   },
+   {
+    "measure": "Leaving spreadsheets or manual work",
+    "accounting": "21 of 154 (14%)",
+    "payroll": "6 of 69 (9%)",
+    "payments": "not in top drivers",
+    "crm": "20 of 118 (17%)"
+   },
+   {
+    "measure": "Share of named leavers held by the top product family",
+    "accounting": "27 of 51 (53%, one vendor)",
+    "payroll": "7 of 30 (23%)",
+    "payments": "25 of 116 (22%)",
+    "crm": "9 of 30 (30%, spreadsheets)"
+   },
+   {
+    "measure": "Stated size: individual / team / larger",
+    "accounting": "14 / 8 / 3",
+    "payroll": "2 / 18 / 11",
+    "payments": "38 / 12 / 0",
+    "crm": "5 / 32 / 0"
+   }
+  ],
+  "reading": "Accounting stands apart in three ways. One vendor accounts for over half of all named exits, where the other markets spread across several. Buyers compare less (21% against 35 to 36% in payments and CRM) because they mostly do not know the options. And it is the only market of the four with no post at ready-to-buy. The asker is typically one person, as in payments and unlike payroll and CRM. A fourth baseline request for invoicing resolved to this same market and a whole-catalogue request returned nothing, so three baselines were used."
+ },
+ "plays": [
+  {
+   "play": "Become the named destination for one kind of QuickBooks leaver",
+   "for_whom": "Sellers of small-business ledgers",
+   "reach": "31 of 154 leaving a QuickBooks product; 51 of 154 currently on one",
+   "asset_to_build": "A switching guide with a working title of 'Leaving QuickBooks Desktop without losing what you use: what moves, what does not, and what your accountant needs', plus a function parity checklist and a two-year price statement.",
+   "first_step_this_week": "Write the parity list for the ten functions these posts name (class tracking, estimates, purchase orders, documents from invoices, payroll, many company files) and answer the 3 freshest posts with it, as help.",
+   "lead_ids": [
+    "C2-0403",
+    "C2-5350",
+    "C2-1213",
+    "X-0054",
+    "X-0048",
+    "C2-0240"
+   ]
+  },
+  {
+   "play": "Show the controls on AI bookkeeping before the claims",
+   "for_whom": "AI-first bookkeeping products and ledgers adding AI",
+   "reach": "24 of 154 posts involve AI; 8 form the bookkeeper-swapper group",
+   "asset_to_build": "A page titled along the lines of 'What our AI does to your books, what it never does, and how to undo it', and a past-years catch-up offer with a fixed price per year.",
+   "first_step_this_week": "Reply publicly to the 4 posts open to it with a plain account of setup effort and the review step.",
+   "lead_ids": [
+    "C2-5622",
+    "C2-5598",
+    "C2-5479",
+    "C2-5477",
+    "C2-5316",
+    "C2-0197"
+   ]
+  },
+  {
+   "play": "Price for people who invoice rarely",
+   "for_whom": "Invoicing and payments tools; ledgers wanting an entry product",
+   "reach": "17 of 154, plus 2 desktop users who only ever used invoicing functions",
+   "asset_to_build": "A no-monthly-fee plan and a page such as 'Send an invoice and get paid by card, no subscription', with country versions.",
+   "first_step_this_week": "Answer the freshest two with what free really costs (card fees) and where your tool sits.",
+   "lead_ids": [
+    "C2-5610",
+    "L-R-0604",
+    "L-R-0565",
+    "C2-1726",
+    "C2-3197",
+    "C2-1822"
+   ]
+  },
+  {
+   "play": "Teach the payout problem by name",
+   "for_whom": "E-commerce accounting connectors and ledgers with marketplace feeds",
+   "reach": "13 of 154 sellers, plus 10 add-on seekers who also keep their ledger",
+   "asset_to_build": "A worked example: 'One deposit, 212 orders: how it should land in your books', per marketplace, including how closed months stay closed.",
+   "first_step_this_week": "Publish the worked example for the two platforms named most (a store platform, 6 posts; a card processor, 3) and use it to answer the open questions.",
+   "lead_ids": [
+    "C2-0475",
+    "C2-4651",
+    "C2-4815",
+    "C2-1671",
+    "C2-1742",
+    "C2-2071"
+   ]
+  },
+  {
+   "play": "A flat price for many companies",
+   "for_whom": "Multi-entity ledgers and mid-market accounting products",
+   "reach": "10 of 154; smaller in count, far larger in value per buyer",
+   "asset_to_build": "A calculator and comparison: 'What 25 companies cost on per-entity pricing, and on ours', with a sample consolidated report and a rollout timeline in weeks.",
+   "first_step_this_week": "Build the calculator from the figures in these posts (140 a month per entity; 400 a month; about 2,000 a year) and send it as an answer to the 2 freshest.",
+   "lead_ids": [
+    "C2-5355",
+    "L-R-0255",
+    "C2-4195",
+    "L-R-0053",
+    "C2-2002",
+    "C2-1902"
+   ]
+  }
+ ],
+ "one_page_brief": "We read 154 hand-picked public posts from people shopping for accounting software over the past 90 days. A third (51) are on QuickBooks and 31 are leaving it, but 16 of those name no alternative and no rival is named more than twice: the destination is open. The real money pain is per-company pricing: 10 posts run many entities and face a jump from about 140 a month each to a 400 a month edition, with ERP as the only step up. 9 posts want desktop-style software back. 24 involve AI, twice the earlier rate, and the newest ask is whether it can replace a bookkeeper; they want review and undo. 23 want a connector, not a new ledger. 41 ask for cheap, yet none names a price they would pay; they object to the shape of pricing. Nobody is ready to buy. Win with guides and specific answers, not demos.",
+ "charts": [
+  {
+   "title": "Who is asking: eight segments and the rest",
+   "type": "bar",
+   "data": [
+    {
+     "label": "Owners who want simple books",
+     "value": 34
+    },
+    {
+     "label": "Invoice-only minimalists",
+     "value": 17
+    },
+    {
+     "label": "Finance teams at month-end",
+     "value": 15
+    },
+    {
+     "label": "QuickBooks walk-outs",
+     "value": 14
+    },
+    {
+     "label": "Payout untanglers",
+     "value": 13
+    },
+    {
+     "label": "Desktop holdouts",
+     "value": 10
+    },
+    {
+     "label": "Many-company operators",
+     "value": 9
+    },
+    {
+     "label": "Bookkeeper swappers",
+     "value": 8
+    },
+    {
+     "label": "Other (firms, add-ons, filing, nonprofits, mis-tagged)",
+     "value": 34
+    }
+   ],
+   "takeaway": "No segment is above a quarter of the 154; this is several small markets, not one."
+  },
+  {
+   "title": "Where QuickBooks leavers say they are going (31 posts)",
+   "type": "bar",
+   "data": [
+    {
+     "label": "No alternative named",
+     "value": 16
+    },
+    {
+     "label": "An outside product named",
+     "value": 9
+    },
+    {
+     "label": "Only the same vendor's other products",
+     "value": 6
+    }
+   ],
+   "takeaway": "Seven in ten have no outside destination in mind."
+  },
+  {
+   "title": "What starts the search (154 posts)",
+   "type": "bar",
+   "data": [
+    {
+     "label": "No event stated",
+     "value": 43
+    },
+    {
+     "label": "Manual work",
+     "value": 27
+    },
+    {
+     "label": "New business or function",
+     "value": 15
+    },
+    {
+     "label": "Price rise or cost out of scale",
+     "value": 12
+    },
+    {
+     "label": "AI seen or pushed",
+     "value": 10
+    },
+    {
+     "label": "Growth",
+     "value": 9
+    },
+    {
+     "label": "Tax deadline or rule change",
+     "value": 8
+    },
+    {
+     "label": "Forced off a product",
+     "value": 6
+    },
+    {
+     "label": "Behind on books",
+     "value": 6
+    },
+    {
+     "label": "Other",
+     "value": 18
+    }
+   ],
+   "takeaway": "Price starts fewer searches (12) than plain manual work (27)."
+  },
+  {
+   "title": "Stage by market: accounting against three neighbours (share of posts)",
+   "type": "stacked",
+   "data": [
+    {
+     "label": "Accounting (154)",
+     "looking": 39,
+     "comparing": 21,
+     "switching": 29,
+     "ready_to_buy": 0,
+     "pain": 10
+    },
+    {
+     "label": "Payroll (69)",
+     "looking": 17,
+     "comparing": 26,
+     "switching": 39,
+     "ready_to_buy": 6,
+     "pain": 12
+    },
+    {
+     "label": "Payments (378)",
+     "looking": 31,
+     "comparing": 35,
+     "switching": 27,
+     "ready_to_buy": 1,
+     "pain": 5
+    },
+    {
+     "label": "CRM (118)",
+     "looking": 33,
+     "comparing": 36,
+     "switching": 16,
+     "ready_to_buy": 3,
+     "pain": 12
+    }
+   ],
+   "takeaway": "Accounting buyers look more and compare less than any neighbour, and none is ready to buy."
+  },
+  {
+   "title": "Latest 30 days against the 60 before (share of posts, pain posts excluded)",
+   "type": "bar",
+   "data": [
+    {
+     "label": "AI involved, latest 30",
+     "value": 20,
+     "base": "14 of 70"
+    },
+    {
+     "label": "AI involved, prior 60",
+     "value": 10,
+     "base": "7 of 68"
+    },
+    {
+     "label": "QuickBooks walk-outs, latest 30",
+     "value": 13,
+     "base": "9 of 70"
+    },
+    {
+     "label": "QuickBooks walk-outs, prior 60",
+     "value": 4,
+     "base": "3 of 68"
+    },
+    {
+     "label": "Invoice-only, latest 30",
+     "value": 14,
+     "base": "10 of 70"
+    },
+    {
+     "label": "Invoice-only, prior 60",
+     "value": 7,
+     "base": "5 of 68"
+    }
+   ],
+   "takeaway": "AI doubled; the other two rises sit on too few posts to trust."
+  },
+  {
+   "title": "Named moves between products",
+   "type": "flow",
+   "data": [
+    {
+     "from": "QuickBooks Desktop",
+     "to": "QuickBooks Online (weighed, mostly rejected)",
+     "value": 6
+    },
+    {
+     "from": "QuickBooks Desktop",
+     "to": "Intuit enterprise products",
+     "value": 2
+    },
+    {
+     "from": "QuickBooks Desktop",
+     "to": "SlowBooks Pro",
+     "value": 2
+    },
+    {
+     "from": "QuickBooks",
+     "to": "Aplos",
+     "value": 2
+    },
+    {
+     "from": "QuickBooks Online",
+     "to": "QuickBooks Desktop",
+     "value": 1
+    },
+    {
+     "from": "QuickBooks Online",
+     "to": "Wave",
+     "value": 1
+    },
+    {
+     "from": "Xero",
+     "to": "QuickBooks",
+     "value": 1
+    },
+    {
+     "from": "Puzzle",
+     "to": "Mercury Books",
+     "value": 1
+    },
+    {
+     "from": "Collective",
+     "to": "Mercury Books",
+     "value": 1
+    },
+    {
+     "from": "FloQast",
+     "to": "BlackLine",
+     "value": 1
+    }
+   ],
+   "takeaway": "The only flow above two posts stays inside one vendor, and it is mostly a rejected option."
+  }
+ ]
+}

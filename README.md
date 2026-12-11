@@ -1,16 +1,18 @@
 # Getwarmleads agent recipes
 
-Ready-made research tasks for your AI agent. Each recipe tells an agent how to read hand-picked buyer demand on [Getwarmleads](https://getwarmleads.co) and return a report on how a market buys: who is asking, what they need, what they are leaving, what they will pay and what stops them.
+Ready-made research tasks for your AI agent. Each recipe tells an agent how to read the hand-picked buyer posts on [Getwarmleads](https://getwarmleads.co) for one market and write a report on how that market buys: who is asking, why now, what they are leaving, what stops them and what they will pay.
 
-Getwarmleads holds public posts of people asking to buy, compare or switch business software, or to hire an agency or freelancer. People read and pick every post by hand. The recipes turn that into insight for one category, one product or one agency service.
+Getwarmleads holds public posts of people asking to buy, compare or switch business software, or to hire an agency or freelancer. People read and pick every post by hand. The recipes turn that into research for one category, one product or one agency service.
+
+**Start on the site: [getwarmleads.co/recipes](https://getwarmleads.co/recipes).** Every recipe has its own page with the text to copy, a field that fills in your market, and the markets where it is offered most. Market pages on the site offer the recipes that fit them, with their own numbers.
 
 ## See what a deep report looks like
 
 An agent read all 154 posts about accounting software and came back with seven findings, eight named buyer segments, a switching map, an objection library, the words buyers use, and five plays.
 
-**[Open the full report](https://getwarmleads.github.io/agent-recipes/examples/market-intelligence-accounting/)** · [section by section](examples/market-intelligence-accounting/README.md)
+**[Open the example report on getwarmleads.co](https://getwarmleads.co/recipes/market-intelligence/example)** (every lead linked) · [the same report hosted here](https://getwarmleads.github.io/agent-recipes/examples/market-intelligence-accounting/) · [section by section](examples/market-intelligence-accounting/README.md)
 
-[![Market intelligence on accounting software: overview and brief](examples/market-intelligence-accounting/01-overview.png)](https://getwarmleads.github.io/agent-recipes/examples/market-intelligence-accounting/)
+[![Market intelligence on accounting software: overview and brief](examples/market-intelligence-accounting/01-overview.png)](https://getwarmleads.co/recipes/market-intelligence/example)
 
 A few of the findings:
 
@@ -23,24 +25,29 @@ A few of the findings:
 | --- | --- |
 | [![Buyer segments](examples/market-intelligence-accounting/03-segments.png)](examples/market-intelligence-accounting/README.md) | [![Switching map](examples/market-intelligence-accounting/04-switching-map.png)](examples/market-intelligence-accounting/README.md) |
 
-Deep reports read the posts themselves, so they need full access. The quick recipes below work on public data with no sign-in.
+## The recipes
 
-## What you can ask
+One free, eight that read the posts themselves and need full access. Without full access a deep recipe still runs on the curator's lines and says what it could not answer.
 
-| Recipe | What you get |
-| --- | --- |
-| [How {market} buyers buy](recipes/market-snapshot.md) | Who is asking, what stage they are at, what they will pay, how soon, and which products they are leaving. |
-| [Why people leave {product}](recipes/why-buyers-leave.md) | The reasons people give for leaving a product, where they go, and what they ask for next. |
-| [What stops {market} buyers](recipes/objections-and-blockers.md) | The objections, blockers and triggers that come up before a purchase, ranked by how often they appear. |
-| [What {market} buyers cannot find](recipes/unmet-needs.md) | Problems people describe with no product in mind: gaps a seller could fill with a feature, an offer or a piece of content. |
-| [Positioning brief for {my product}](recipes/positioning-brief.md) | The buyer to speak to first, what starts their search, what they compare you with, and the claim that answers it. |
-| [What {market} buyers ask before they buy](recipes/content-ideas.md) | The questions buyers ask, grouped into topics for pages, posts and answers. |
-| [What businesses asking for {service} want](recipes/agency-demand-brief.md) | For agencies and freelancers: who is hiring, what they ask for, budgets, timing, and agency, freelancer or hire. |
-| [What changed in {market} this week](recipes/new-this-week.md) | New and updated demand since your last run, and the posts worth reading first. |
+<!-- RECIPES:START -->
+| Recipe | What you get | Level | Offered on |
+| --- | --- | --- | --- |
+| [Market snapshot](https://getwarmleads.co/recipes/market-snapshot) ([file](recipes/market-snapshot.md)) | Who is asking, what stage they are at, what they will pay, how soon, and which products they are leaving. | Free | every market page |
+| [Market intelligence](https://getwarmleads.co/recipes/market-intelligence) ([file](recipes/market-intelligence.md)) | The full picture of a market: findings, buyer segments, a switching map, objections, the words buyers use, money, whitespace and plays. | Full access | industry pages, product type pages |
+| [Product report](https://getwarmleads.co/recipes/product-report) ([file](recipes/product-report.md)) | Everything buyers say about one product: who uses it, who compares it, why they choose it, why they leave and what it is weighed against. | Full access | product pages |
+| [Hiring demand](https://getwarmleads.co/recipes/hiring-demand) ([file](recipes/hiring-demand.md)) | For agencies and freelancers: who is hiring, what for, for how much and how soon, and whether they want an agency, a freelancer or a hire. | Full access | agency service pages |
+| [Switching playbook](https://getwarmleads.co/recipes/switching-playbook) ([file](recipes/switching-playbook.md)) | Why people leave a product, where they go, what would have kept them, and how to become the place they land. | Full access | product pages |
+| [Objection library](https://getwarmleads.co/recipes/objection-library) ([file](recipes/objection-library.md)) | What stops buyers in a market, the fear behind each objection, how often it comes up, and the answer that works. | Full access | industry pages, product type pages, agency service pages |
+| [Buyer language and content plan](https://getwarmleads.co/recipes/buyer-language) ([file](recipes/buyer-language.md)) | The words buyers use, the vendor words they never use, the questions they ask, and a content plan built on them. | Full access | industry pages, product type pages, agency service pages |
+| [Pricing and packaging read](https://getwarmleads.co/recipes/pricing-read) ([file](recipes/pricing-read.md)) | Every price buyers state and what it refers to, the anchors they compare against, what they object to in pricing, and packaging ideas. | Full access | industry pages, product type pages, agency service pages |
+| [Weekly brief](https://getwarmleads.co/recipes/weekly-brief) ([file](recipes/weekly-brief.md)) | What changed in a market this week: new posts, what they ask for, what is rising, and the leads worth reading first. | Full access | every market page |
+<!-- RECIPES:END -->
+
+"Complete" means every picked post a market holds, across every sub-category, including posts older than 90 days that have left the lists; never the posts the curator read and turned down. The MCP tool `read_market` returns exactly that, page by page.
 
 ## Three quick examples
 
-Run on public data, with no sign-in, on 10 December 2026:
+Run on public data, with no sign-in, on 10 December 2026 (with earlier versions of the recipes):
 
 - [How accounting software buyers buy](examples/market-snapshot-accounting.md): 154 posts. 60 looking, 45 switching, 33 comparing. Price comes up in 26.
 - [Why people leave QuickBooks](examples/why-buyers-leave-quickbooks.md): 26 leaving, 12 more comparing. 25 have not said where they are going.
@@ -48,15 +55,24 @@ Run on public data, with no sign-in, on 10 December 2026:
 
 ## How to use a recipe
 
-1. **Connect the Getwarmleads MCP server to your agent.** The address is `https://getwarmleads.co/mcp`. Public data needs no key.
+1. **Connect your agent to the Getwarmleads MCP server** at `https://getwarmleads.co/mcp`. Public data needs no key. Setup for each agent: [getwarmleads.co/agents](https://getwarmleads.co/agents).
    - Claude Code: `claude mcp add --transport http getwarmleads https://getwarmleads.co/mcp`
    - Other agents: add a remote MCP server (streamable HTTP) with that address.
-2. **Give the agent a recipe.** Paste the recipe file, or its address, and name your market. For example: "Follow this recipe for help desk software."
-3. **Read the report.** Each one ends by saying what it could not answer from public data.
+2. **Ask in plain words, or paste the recipe.** The server lists the recipes to your agent itself (`list_recipes`, `get_recipe`, and one prompt per recipe), so "why are people leaving QuickBooks?" is enough. Or copy a recipe from [its page](https://getwarmleads.co/recipes) with your market filled in.
+3. **Read the report.** It paraphrases, never quotes, and ends with the leads to act on and what it could not answer.
 
-### As a Claude skill
+### As a Claude Code plugin
 
-Copy the folder `skills/getwarmleads-insights` into your skills folder (for Claude Code, `~/.claude/skills/`). Then ask in plain words, for example "why are people leaving HubSpot?", and the skill picks the recipe.
+One install brings the MCP server and the skill:
+
+```
+/plugin marketplace add Getwarmleads/agent-recipes
+/plugin install getwarmleads@getwarmleads-plugins
+```
+
+### As a Claude skill only
+
+Copy the folder `skills/getwarmleads-insights` into your skills folder (for Claude Code, `~/.claude/skills/`) and add the MCP server as in step 1. Then ask in plain words and the skill picks the recipe.
 
 ## What the agent can read
 
@@ -65,20 +81,18 @@ Copy the folder `skills/getwarmleads-insights` into your skills folder (for Clau
 | Public (no sign-in) | The curator's headline, what they need, why it is a lead, tags, age in days, and all counts | The shape of a market, with real counts |
 | Full access | Also the post itself | The reasons in buyers' own reasoning, objections ranked, what nearly kept them |
 
-Every recipe works at public access. Each report says how many posts were locked and what a fuller read would add.
-
 ## The rules
 
 Short version, in every recipe. Full text in [RULES.md](RULES.md).
 
-- Counts are from hand-picked posts in the last 90 days, written with their base. They are not the whole market.
+- Counts are from hand-picked posts, written with their base. They are not the whole market.
 - No quotes, no names, no links to the original post. Paraphrase.
 - Thin evidence gets a short answer.
 - Research only. The recipes never draft outreach, and Getwarmleads never posts, replies or messages for you.
 
 ## Contributing
 
-New recipes are welcome. Keep the structure of the existing files (use it when, ask your agent, inputs, steps, the report, rules), use only the server's real tools and fields, and add a worked example from public data.
+The recipe files and the skill are generated from the Getwarmleads site's source, so the site, the MCP server and this folder always say the same thing. Suggestions are welcome as issues.
 
 ## Licence
 

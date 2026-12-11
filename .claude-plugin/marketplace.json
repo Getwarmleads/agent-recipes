@@ -1,0 +1,12 @@
+{
+  "name": "getwarmleads-plugins",
+  "owner": { "name": "Getwarmleads" },
+  "description": "Getwarmleads for Claude Code: hand-picked buyer posts and agent recipes for market research.",
+  "plugins": [
+    {
+      "name": "getwarmleads",
+      "source": "./",
+      "description": "The Getwarmleads MCP server and the agent recipes skill: market research from hand-picked buyer posts."
+    }
+  ]
+}

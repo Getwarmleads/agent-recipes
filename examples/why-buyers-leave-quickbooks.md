@@ -1,6 +1,6 @@
 # Example: why people leave QuickBooks
 
-**Recipe:** [why-buyers-leave](../recipes/why-buyers-leave.md)
+**Recipe:** [switching-playbook](../recipes/switching-playbook.md) (this example was run with its earlier version, "why buyers leave")
 **Asked:** "Use Getwarmleads to tell me why people are leaving QuickBooks."
 **Data:** public access, 26 hand-picked posts from the last 90 days, read on 10 December 2026. Every post was locked.
 

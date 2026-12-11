@@ -3,7 +3,7 @@
 **What was asked:** "Give me the full picture of accounting software buyers."
 **What the agent did:** read all 154 hand-picked posts in the market at full access, coded each one by hand (who is asking, what happened, what they use, what failed, what they fear, what they pay), then analysed across the set. 16 calls to the Getwarmleads server. 10 December 2026.
 
-**Open the full report:** https://getwarmleads.github.io/agent-recipes/examples/market-intelligence-accounting/
+**Open the full report:** https://getwarmleads.co/recipes/market-intelligence/example (every lead linked; also hosted here: https://getwarmleads.github.io/agent-recipes/examples/market-intelligence-accounting/)
 
 No poster is quoted or named. Every line is a paraphrase, every number carries its base, and the report was checked against every post for copied wording.
 

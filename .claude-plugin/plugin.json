@@ -1,0 +1,10 @@
+{
+  "name": "getwarmleads",
+  "version": "1.0.0",
+  "description": "Research how a market buys from hand-picked buyer posts: the Getwarmleads MCP server plus the getwarmleads-insights skill with nine agent recipes.",
+  "author": { "name": "Getwarmleads" },
+  "homepage": "https://getwarmleads.co/recipes",
+  "repository": "https://github.com/Getwarmleads/agent-recipes",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://getwarmleads.co/privacy"
+}

@@ -1,6 +1,6 @@
 # Example: what businesses asking for SEO help want
 
-**Recipe:** [agency-demand-brief](../recipes/agency-demand-brief.md)
+**Recipe:** [hiring-demand](../recipes/hiring-demand.md) (this example was run with its earlier version, "agency demand brief")
 **Asked:** "Use Getwarmleads to show me what businesses asking for SEO help want."
 **Data:** public access, 87 hand-picked posts from the last 90 days, read on 10 December 2026. Every post was locked.
 
