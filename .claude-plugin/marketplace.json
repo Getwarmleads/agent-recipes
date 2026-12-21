@@ -1,12 +1,12 @@
 {
   "name": "getwarmleads-plugins",
   "owner": { "name": "Getwarmleads" },
-  "description": "Getwarmleads for Claude Code: hand-picked buyer posts and agent recipes for market research.",
+  "description": "Getwarmleads for Claude Code: leads for your AI agent over MCP, and agent recipes for market research.",
   "plugins": [
     {
       "name": "getwarmleads",
       "source": "./",
-      "description": "The Getwarmleads MCP server and the agent recipes skill: market research from hand-picked buyer posts."
+      "description": "The Getwarmleads MCP server: hand-picked leads from Reddit, LinkedIn, X, Hacker News and Bluesky (people asking to buy software or hire an agency), plus nine agent recipes for market research."
     }
   ]
 }

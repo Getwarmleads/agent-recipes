@@ -7,7 +7,7 @@ description: Buying-behaviour and intent research for a software category, a pro
 
 # Getwarmleads insights
 
-Getwarmleads holds hand-picked public posts of people asking to buy, compare or switch business software, or to hire an agency or freelancer. This skill turns that into a research report for one market.
+Getwarmleads holds hand-picked public posts of people asking to buy, compare or switch business software, or to hire an agency. This skill turns that into a research report for one market.
 
 ## Before you start
 
@@ -21,7 +21,7 @@ Getwarmleads holds hand-picked public posts of people asking to buy, compare or 
 | Who is asking, what stage they are at, what they will pay, how soon, and which products they are leaving. | `recipes/market-snapshot.md` | Free |
 | The full picture of a market: findings, buyer segments, a switching map, objections, the words buyers use, money, whitespace and plays. | `recipes/market-intelligence.md` | Full access |
 | Everything buyers say about one product: who uses it, who compares it, why they choose it, why they leave and what it is weighed against. | `recipes/product-report.md` | Full access |
-| For agencies and freelancers: who is hiring, what for, for how much and how soon, and whether they want an agency, a freelancer or a hire. | `recipes/hiring-demand.md` | Full access |
+| For agencies and freelancers: who is hiring, what for, for how much and how soon, and whether they ask for an agency, are open to either, or want a hire. | `recipes/hiring-demand.md` | Full access |
 | Why people leave a product, where they go, what would have kept them, and how to become the place they land. | `recipes/switching-playbook.md` | Full access |
 | What stops buyers in a market, the fear behind each objection, how often it comes up, and the answer that works. | `recipes/objection-library.md` | Full access |
 | The words buyers use, the vendor words they never use, the questions they ask, and a content plan built on them. | `recipes/buyer-language.md` | Full access |

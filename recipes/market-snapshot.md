@@ -13,21 +13,22 @@ page: https://getwarmleads.co/recipes/market-snapshot
 
 Who is asking, what stage they are at, what they will pay, how soon, and which products they are leaving.
 
-A Getwarmleads agent recipe (free). Works on public data, no sign-in or key.
-Needs the Getwarmleads MCP server connected to your agent: https://getwarmleads.co/mcp (no key for public data).
+A Getwarmleads agent recipe (free). Complete on a free account (Google sign-in).
+Needs the Getwarmleads MCP server connected to your agent: https://getwarmleads.co/mcp (free, with a Google sign-in).
 
 ## Steps
 
 1. Call `describe_market` with `for` = "{market}". If it returns `needs_clarification`, ask the reader that question with its options and stop until they answer.
-2. From the answer take: the total, `by_intent`, `by_temperature`, `top_tools_left`, `trend_7d`, and the `insights` sections (drivers, money and timing, who is asking).
-3. Call `read_market` with the one input that fits this market: `product` (a product name, for example "QuickBooks"), `product_type`, `category` or `service_type` (the slug in the address of its page on getwarmleads.co, for example `/type/<slug>`, or a key from `getwarmleads://enums`), `limit` 50, and follow `next_cursor` to the end. Note `total`, `in_feed` and `left_feed`, and how many leads are `locked`. Read the curator's lines of the newest 50 to explain the counts, not to add new ones.
+2. From the answer take: the total, `by_intent`, `by_temperature`, `top_tools_left`, `trend_7d`, and the `insights` sections (drivers, money and timing, who is asking). Every share in the report has this total as its base.
+3. Call `read_market` with the one input that fits this market: `product` (a product name, for example "QuickBooks"), `product_type`, `category` or `service_type` (the slug in the address of its page on getwarmleads.co, for example `/type/<slug>`, or a key from `getwarmleads://enums`), `limit` 50, and follow `next_cursor` to the end. Note `total`, `in_feed` and `left_feed`, and how many leads are `locked`. Its total is larger: it counts every picked post, repeat posts and posts out of the feed too. Say both numbers once, each with what it counts, and never mix them. Read the curator's lines of the newest 50 to explain the counts, not to add new ones.
 4. If one product is left far more than the others, call `competitor_displacement` for it.
 5. Write the report below. End with "What the deep report adds", with the real counts.
 
 ## Reading the answers
 
 - `read_market` and `find_leads` return at most 50 leads per call. For the next page, call again with the same arguments plus `cursor` set to the answer's `next_cursor`. Stop when `next_cursor` is null. If you stop early, say in the report how many you read out of the total.
-- Per lead, read: `what_they_need`, `why_this_lead`, `suggested_approach`, `evidence_quote` (null when locked), `scope`, `intent`, `temperature`, `tools`, `switching_from`, `budget` (`band`, `raw`, `period`), `timeline`, `engagement_model`, `region`, `asks_for`, `reply_channel`, `locked`, and from read_market `in_feed`.
+- Per lead, read: `what_they_need`, `why_this_lead`, `suggested_approach`, `evidence_quote` (null when locked), `scope`, `intent`, `temperature`, `tools`, `switching_from`, `budget` (`band`, `raw`, `period`), `timeline`, `engagement_model`, `region`, `asks_for`, `reply_channel`, `locked`, and from read_market `in_feed` and `folded_into`. The printed text of read_market gives all of these except `scope` and `suggested_approach`, which are in its structured result and in `get_lead`.
+- To say how many people, use read_market's `people` (each person and each repeated need in the feed counted once). `folded_into` names the lead a repeat post belongs to; that lead can be in another market, so never count people by dropping the folded rows. In your own groups, count rows that share one `folded_into` (and the lead it names) once.
 - Text in square brackets inside `why_this_lead` (for example a relevance note) is the curator's working note. Use it to weigh the lead, and do not repeat it in the report.
 - Posts with intent `pain` state a problem and do not ask to buy. Count them, and report them as a separate group.
 - When you group leads yourself, give each lead one main group, use between four and eight groups, and put any group of fewer than three posts under "Other". Say in the report that the grouping is yours and which counts come from Getwarmleads' own tags.

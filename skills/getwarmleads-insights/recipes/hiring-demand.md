@@ -2,7 +2,7 @@
 name: hiring-demand
 title: "Hiring demand: {market}"
 level: full
-summary: "For agencies and freelancers: who is hiring, what for, for how much and how soon, and whether they want an agency, a freelancer or a hire."
+summary: "For agencies and freelancers: who is hiring, what for, for how much and how soon, and whether they ask for an agency, are open to either, or want a hire."
 offered_on: [agency service pages]
 page: https://getwarmleads.co/recipes/hiring-demand
 ---
@@ -11,10 +11,10 @@ page: https://getwarmleads.co/recipes/hiring-demand
 
 # Hiring demand: {market}
 
-For agencies and freelancers: who is hiring, what for, for how much and how soon, and whether they want an agency, a freelancer or a hire.
+For agencies and freelancers: who is hiring, what for, for how much and how soon, and whether they ask for an agency, are open to either, or want a hire.
 
 A Getwarmleads agent recipe (full access). Needs full access: it reads the posts themselves. Without it the agent works from the curator's lines and says what it could not answer.
-Needs the Getwarmleads MCP server connected to your agent: https://getwarmleads.co/mcp (no key for public data).
+Needs the Getwarmleads MCP server connected to your agent: https://getwarmleads.co/mcp (free, with a Google sign-in).
 
 ## Steps
 
@@ -22,7 +22,7 @@ Needs the Getwarmleads MCP server connected to your agent: https://getwarmleads.
 2. Code each lead, one row per lead id: who is asking (role, company size), the job they need done, the trigger (why now), the current tool and what failed, the alternatives named, the decision criteria, the fears, every price figure and what it refers to, and the urgency. Leave a code empty when the lead does not say; never guess.
 3. Analyse across the coded set:
    - Group the leads by who is hiring (business type and size) and by the outcome they ask for.
-   - Split them by asks_for (agency, freelancer, either, a hire) and by engagement_model (project, retainer, hourly).
+   - Split them by asks_for (an agency, an agency or a freelancer, a hire) and by engagement_model (project, retainer, hourly).
    - Collect every budget (budget.band, budget.raw, budget.period) with what it is for, and the timelines.
    - Rank what makes them trust or reject a provider (past results, price, reporting, fears of being burned).
 4. Write the report in the layout below, every count with its base ("16 of 31").
@@ -31,7 +31,8 @@ Needs the Getwarmleads MCP server connected to your agent: https://getwarmleads.
 ## Reading the answers
 
 - `read_market` and `find_leads` return at most 50 leads per call. For the next page, call again with the same arguments plus `cursor` set to the answer's `next_cursor`. Stop when `next_cursor` is null. If you stop early, say in the report how many you read out of the total.
-- Per lead, read: `what_they_need`, `why_this_lead`, `suggested_approach`, `evidence_quote` (null when locked), `scope`, `intent`, `temperature`, `tools`, `switching_from`, `budget` (`band`, `raw`, `period`), `timeline`, `engagement_model`, `region`, `asks_for`, `reply_channel`, `locked`, and from read_market `in_feed`.
+- Per lead, read: `what_they_need`, `why_this_lead`, `suggested_approach`, `evidence_quote` (null when locked), `scope`, `intent`, `temperature`, `tools`, `switching_from`, `budget` (`band`, `raw`, `period`), `timeline`, `engagement_model`, `region`, `asks_for`, `reply_channel`, `locked`, and from read_market `in_feed` and `folded_into`. The printed text of read_market gives all of these except `scope` and `suggested_approach`, which are in its structured result and in `get_lead`.
+- To say how many people, use read_market's `people` (each person and each repeated need in the feed counted once). `folded_into` names the lead a repeat post belongs to; that lead can be in another market, so never count people by dropping the folded rows. In your own groups, count rows that share one `folded_into` (and the lead it names) once.
 - Text in square brackets inside `why_this_lead` (for example a relevance note) is the curator's working note. Use it to weigh the lead, and do not repeat it in the report.
 - Posts with intent `pain` state a problem and do not ask to buy. Count them, and report them as a separate group.
 - When you group leads yourself, give each lead one main group, use between four and eight groups, and put any group of fewer than three posts under "Other". Say in the report that the grouping is yours and which counts come from Getwarmleads' own tags.
@@ -44,7 +45,7 @@ Needs the Getwarmleads MCP server connected to your agent: https://getwarmleads.
 - **In one paragraph:** How many are hiring, for what, and the single most useful fact.
 - **Who is hiring:** Business types and sizes, with counts.
 - **What they ask for:** Outcomes and deliverables, ranked with counts.
-- **Agency, freelancer or hire:** The split by asks_for and engagement model, with counts.
+- **Who they want to hire:** The split by asks_for and engagement model, with counts.
 - **Budgets and timing:** Every stated budget and what it covers, the spread, and how soon they need it.
 - **Decision criteria:** The criteria buyers state, ranked with counts and a note on who weighs each most; then what actually decides, where it differs from what they ask for.
 - **Objections:** What stops or slows a purchase: each objection with its count, the fear behind it, and the answer that works (say when the answer is inferred, since replies are not in the data).

@@ -14,14 +14,14 @@ page: https://getwarmleads.co/recipes/weekly-brief
 What changed in a market this week: new posts, what they ask for, what is rising, and the leads worth reading first.
 
 A Getwarmleads agent recipe (full access). Needs full access: it reads the posts themselves. Without it the agent works from the curator's lines and says what it could not answer.
-Needs the Getwarmleads MCP server connected to your agent: https://getwarmleads.co/mcp (no key for public data).
+Needs the Getwarmleads MCP server connected to your agent: https://getwarmleads.co/mcp (free, with a Google sign-in).
 
 ## Steps
 
 1. Pull every picked lead for this market: call `read_market` with the one input that fits this market: `product` (a product name, for example "QuickBooks"), `product_type`, `category` or `service_type` (the slug in the address of its page on getwarmleads.co, for example `/type/<slug>`, or a key from `getwarmleads://enums`), `limit` 50, and follow `next_cursor` until it is null. Keep every lead, in the feed or not. Write down `total`, `in_feed`, `left_feed` and `scope.matched`. Do not stop at a cap: the report is about the complete set.
 2. Code each lead, one row per lead id: who is asking (role, company size), the job they need done, the trigger (why now), the current tool and what failed, the alternatives named, the decision criteria, the fears, every price figure and what it refers to, and the urgency. Leave a code empty when the lead does not say; never guess.
 3. Analyse across the coded set:
-   - Take the leads posted in the last 7 days (age_hours under 168) and those updated since the last run (updated_at).
+   - Call find_leads for this market (`tags.product_types`, `tags.service_types` or `filters.tool`) with `filters.since` set to the `as_of` of your last run (first run: the instant 7 days ago, e.g. "2026-12-09T00:00:00Z"): it returns only the leads added or updated since. Of those, the ones printed as 7 days old or less are this week's new posts.
    - Compare them with the 3 weeks before: new needs, new products named, new triggers, any change in buying stage.
    - Pick the leads to read first: the newest, the readiest, the ones leaving a product.
 4. Write the report in the layout below, every count with its base ("16 of 31").
@@ -30,7 +30,8 @@ Needs the Getwarmleads MCP server connected to your agent: https://getwarmleads.
 ## Reading the answers
 
 - `read_market` and `find_leads` return at most 50 leads per call. For the next page, call again with the same arguments plus `cursor` set to the answer's `next_cursor`. Stop when `next_cursor` is null. If you stop early, say in the report how many you read out of the total.
-- Per lead, read: `what_they_need`, `why_this_lead`, `suggested_approach`, `evidence_quote` (null when locked), `scope`, `intent`, `temperature`, `tools`, `switching_from`, `budget` (`band`, `raw`, `period`), `timeline`, `engagement_model`, `region`, `asks_for`, `reply_channel`, `locked`, and from read_market `in_feed`.
+- Per lead, read: `what_they_need`, `why_this_lead`, `suggested_approach`, `evidence_quote` (null when locked), `scope`, `intent`, `temperature`, `tools`, `switching_from`, `budget` (`band`, `raw`, `period`), `timeline`, `engagement_model`, `region`, `asks_for`, `reply_channel`, `locked`, and from read_market `in_feed` and `folded_into`. The printed text of read_market gives all of these except `scope` and `suggested_approach`, which are in its structured result and in `get_lead`.
+- To say how many people, use read_market's `people` (each person and each repeated need in the feed counted once). `folded_into` names the lead a repeat post belongs to; that lead can be in another market, so never count people by dropping the folded rows. In your own groups, count rows that share one `folded_into` (and the lead it names) once.
 - Text in square brackets inside `why_this_lead` (for example a relevance note) is the curator's working note. Use it to weigh the lead, and do not repeat it in the report.
 - Posts with intent `pain` state a problem and do not ask to buy. Count them, and report them as a separate group.
 - When you group leads yourself, give each lead one main group, use between four and eight groups, and put any group of fewer than three posts under "Other". Say in the report that the grouping is yours and which counts come from Getwarmleads' own tags.
