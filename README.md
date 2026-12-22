@@ -1,10 +1,30 @@
-# Getwarmleads: a remote MCP server for leads, with agent recipes
+# Getwarmleads: leads MCP server and agent skill
 
-Endpoint: `https://getwarmleads.co/mcp` (Streamable HTTP, free Google sign-in). Your AI agent gets hand-picked public posts, from Reddit, LinkedIn, X, Hacker News and Bluesky, of people asking to buy, compare or switch software, or to hire an agency. New here? Connecting creates your free account. How to add it: [llms-install.md](llms-install.md).
+![Getwarmleads: hand-picked leads for your AI agent](https://github.com/user-attachments/assets/67343390-5561-47be-bfda-9ce3ace831e2)
+
+Find leads for your business from Claude, ChatGPT, Cursor or any agent that speaks MCP. Say what you sell, and your agent gets hand-picked public posts, from Reddit, LinkedIn, X, Hacker News and Bluesky, by people asking to buy, compare or switch software, or to hire an agency.
+
+```
+claude mcp add --transport http getwarmleads https://getwarmleads.co/mcp
+```
+
+Then ask: "Find leads for my SEO agency. We work with restaurants."
+
+- **Address:** `https://getwarmleads.co/mcp` (Streamable HTTP, free Google sign-in). New here? Connecting creates your free account.
+- **Free:** 25 leads opened in full each day. An opened lead has the post, who wrote it and the link.
+- **Other apps:** [llms-install.md](llms-install.md) · **What it is:** [getwarmleads.co/leads-agent](https://getwarmleads.co/leads-agent)
+- **Skill:** [find-leads](skills/find-leads/SKILL.md) takes your agent from "who needs this?" to a reply you can edit. It never posts or sends anything.
+
+| | |
+| --- | --- |
+| ![The Getwarmleads page for agents, with the MCP address to copy](https://github.com/user-attachments/assets/0806cb8d-0746-412f-a576-772a2a7da61c) | ![A market page on Getwarmleads: how many people are looking for a CRM, their buying stage and what they are leaving](https://github.com/user-attachments/assets/7884470c-ca34-478a-ace7-1dd7bd3734d5) |
+| ![An agent running find_leads: five CRM leads, each with the need, the reason and how to reply](https://github.com/user-attachments/assets/36c53192-ece4-46df-959c-a52f20cae90f) | ![An agent running describe_market: buying stages, tools people leave and what drives them](https://github.com/user-attachments/assets/75501607-1c40-4f5a-a50e-9cd4b114d63a) |
+
+https://github.com/user-attachments/assets/d4b351a3-941c-4690-a9e1-a7ac4c1053d2
 
 This repo also holds the agent recipes: ready-made research tasks for your AI agent. Each recipe tells an agent how to read the hand-picked buyer posts on [Getwarmleads](https://getwarmleads.co) for one market and write a report on how that market buys: who is asking, why now, what they are leaving, what stops them and what they will pay.
 
-Getwarmleads holds public posts of people asking to buy, compare or switch business software, or to hire an agency. People read and pick every post by hand. The recipes turn that into research for one category, one product or one agency service.
+Getwarmleads holds public posts of people asking to buy, compare or switch business software, or to hire an agency. Every post is picked one by one, with AI doing part of the reading. The recipes turn that into research for one category, one product or one agency service.
 
 **Start on the site: [getwarmleads.co/recipes](https://getwarmleads.co/recipes).** Every recipe has its own page with the text to copy once you log in (free), a field that fills in your market, and the markets where it is offered most. Market pages on the site offer the recipes that fit them, with their own numbers.
 

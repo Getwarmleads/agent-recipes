@@ -1,0 +1,22 @@
+{
+  "identifier": "getwarmleads-leads",
+  "name": "Getwarmleads",
+  "version": "1.0.1",
+  "author": "Getwarmleads",
+  "authorUrl": "https://github.com/Getwarmleads",
+  "category": "productivity",
+  "description": "Hand-picked leads from Reddit, LinkedIn, X, Hacker News and Bluesky: people asking to buy or hire.",
+  "homepage": "https://getwarmleads.co/leads-agent",
+  "icon": "https://getwarmleads.co/icons/icon-512.png",
+  "cloudEndpoint": "https://getwarmleads.co/mcp",
+  "tags": [
+    "leads",
+    "lead-generation",
+    "sales-leads",
+    "buying-intent",
+    "saas-leads",
+    "agency-leads",
+    "reddit",
+    "linkedin"
+  ]
+}

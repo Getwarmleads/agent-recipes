@@ -3,8 +3,17 @@
   "name": "co.getwarmleads/leads",
   "title": "Getwarmleads",
   "description": "Hand-picked leads from Reddit, LinkedIn, X, Hacker News and Bluesky: people asking to buy or hire.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://getwarmleads.co",
+  "icons": [
+    {
+      "src": "https://getwarmleads.co/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
