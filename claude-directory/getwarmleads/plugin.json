@@ -1,0 +1,14 @@
+{
+  "name": "getwarmleads",
+  "version": "1.0.0",
+  "description": "Find leads for your business: hand-picked public posts by people asking to buy software or hire an agency, each with a link to the original post.",
+  "author": {
+    "name": "Getwarmleads",
+    "email": "liam@getwarmleads.co",
+    "url": "https://getwarmleads.co"
+  },
+  "homepage": "https://getwarmleads.co/leads-agent",
+  "repository": "https://github.com/Getwarmleads/agent-recipes",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://getwarmleads.co/privacy"
+}

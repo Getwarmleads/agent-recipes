@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "getwarmleads": {
+      "type": "http",
+      "url": "https://getwarmleads.co/mcp"
+    }
+  }
+}
